@@ -17,6 +17,25 @@
         "build"
       ]
     },
+    "@fairgarden/design#build": {
+      "dependsOn": [
+        "^build"
+      ],
+      "outputs": [
+        "foundations/**",
+        "actions/**",
+        "navigation/**",
+        "forms/**",
+        "feedback/**",
+        "overlays/**",
+        "disclosure/**",
+        "page/**",
+        "content/**",
+        "data/**",
+        "utils/**",
+        "icons/**"
+      ]
+    },
     "lint": {
       "dependsOn": [
         "^lint"

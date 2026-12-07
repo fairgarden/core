@@ -26,11 +26,62 @@
     "dist": "node packages/distribution/src/cli.ts"
   },
   "devDependencies": {
-    "turbo": "^2.11.2",
-    "@fairgarden/distribution": "^0.1.0-alpha.3"
+    "@fairgarden/distribution": "^0.1.0-alpha.3",
+    "turbo": "^2.11.13"
   },
   "packageManager": "pnpm@12.6.0+sha512.3ef68f951cb111ac204b4a5a16f0b2ddf0da56a96e0413e81d855d9f0b55ef926714709028e1cd00c405c2c5fb7b9e8ec4dc46777c805d0373c2f2ff00fd20ec",
   "files": [
     "policies"
-  ]
+  ],
+  "distribution": {
+    "vercel": {
+      "projects": {
+        "apps/monolith": "fairgarden-core"
+      }
+    },
+    "modules": {
+      "@fairgarden/policy": {
+        "version": "0.1.0-alpha.0",
+        "path": "packages/policy",
+        "repository": "https://github.com/fairgarden/policy.git",
+        "commit": "4a51b91ce0c9bcd6fd604a7c8c05942cf6c40fa4"
+      },
+      "@fairgarden/design": {
+        "version": "0.1.0-alpha.4",
+        "path": "packages/design",
+        "repository": "https://github.com/fairgarden/design.git",
+        "commit": "4082cf2ced58adac6899edf6116e004a87fd5544"
+      },
+      "@fairgarden/monolith": {
+        "version": "0.1.0-alpha.1",
+        "path": "packages/monolith",
+        "repository": "https://github.com/fairgarden/monolith.git",
+        "commit": "44efeb84cb9a5d6ab595d59d56a49de40cb5eeb8"
+      },
+      "@fairgarden/indicators": {
+        "version": "0.1.0-alpha.2",
+        "path": "packages/indicators",
+        "repository": "https://github.com/fairgarden/indicators.git",
+        "commit": "1b9c3a625688c249df1edfe42e128f3a4c5e8db3"
+      },
+      "@fairgarden/distribution": {
+        "version": "0.1.0-alpha.8",
+        "path": "packages/distribution",
+        "repository": "https://github.com/fairgarden/distribution.git",
+        "commit": "7962a00873961e5d1ecafbe085dcd08dd247c0ac"
+      },
+      "@fairgarden/id": {
+        "version": "0.1.0-alpha.0",
+        "path": "apps/id",
+        "repository": "https://github.com/fairgarden/id.git",
+        "commit": "09262342d4bcb386006a2e2b8e37b1eb2a24b52b"
+      },
+      "@fairgarden/members": {
+        "version": "0.1.0-alpha.0",
+        "path": "apps/members",
+        "repository": "https://github.com/fairgarden/members.git",
+        "commit": "d08534dba6a7607f606762cf8b03eaca420e0e10"
+      }
+    }
+  }
 }
