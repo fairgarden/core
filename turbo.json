@@ -128,7 +128,9 @@
         ".next/**",
         "!.next/cache/**",
         "dist/**",
-        ".policy/**"
+        ".policy/**",
+        "app/**",
+        "pages/**"
       ]
     },
     "@fairgarden/id#dev": {
