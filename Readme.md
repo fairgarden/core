@@ -10,12 +10,12 @@ Version **26.12.01-alpha.0**
 
 | Module | Version | Pinned at | Path |
 | --- | --- | --- | --- |
-| [`@fairgarden/id`](https://github.com/fairgarden/id) | 0.1.0-alpha.0 | [76ec795](https://github.com/fairgarden/id/commit/76ec79514c21499911766d9ebb869a10759a5fe2) — untagged | `apps/id` |
-| [`@fairgarden/members`](https://github.com/fairgarden/members) | 0.1.0-alpha.0 | [0fa3316](https://github.com/fairgarden/members/commit/0fa331620a935c0161bd13d41ac4271d9251097e) — untagged | `apps/members` |
+| [`@fairgarden/id`](https://github.com/fairgarden/id) | 0.1.0-alpha.0 | [1426ae7](https://github.com/fairgarden/id/commit/1426ae754e65945c3ff3d4af06572af480873ce3) — untagged | `apps/id` |
+| [`@fairgarden/members`](https://github.com/fairgarden/members) | 0.1.0-alpha.0 | [8245379](https://github.com/fairgarden/members/commit/82453794d1a5766f8383f93ef4f7093e72dc6efd) — untagged | `apps/members` |
 | [`@fairgarden/design`](https://github.com/fairgarden/design)<br>FairGarden Design System | 0.1.0-alpha.4 | [3fb65f5](https://github.com/fairgarden/design/commit/3fb65f5d1fbb03f2654f4fc4586345cea0f571cb) — unreleased, after v0.1.0-alpha.3 | `packages/design` |
-| [`@fairgarden/distribution`](https://github.com/fairgarden/distribution)<br>Compose versioned modules into a distribution, and extend one distribution from another | 0.1.0-alpha.8 | [3850084](https://github.com/fairgarden/distribution/commit/3850084798f81c52b09e789913ea9fed8e3dc033) — unreleased, after v0.1.0-alpha.7 | `packages/distribution` |
+| [`@fairgarden/distribution`](https://github.com/fairgarden/distribution)<br>Compose versioned modules into a distribution, and extend one distribution from another | 0.1.0-alpha.8 | [83f8752](https://github.com/fairgarden/distribution/commit/83f87522930ec498af879410ee6ef46e31fd3f7f) — unreleased, after v0.1.0-alpha.7 | `packages/distribution` |
 | [`@fairgarden/indicators`](https://github.com/fairgarden/indicators)<br>Put locale, preferences and flags into the path, so every variant of a Next.js page is a static cache key | 0.1.0-alpha.2 | [778fa8d](https://github.com/fairgarden/indicators/commit/778fa8da21ebeb712e319dcae1294fc57cd7b1f9) — unreleased, after v0.1.0-alpha.1 | `packages/indicators` |
-| [`@fairgarden/monolith`](https://github.com/fairgarden/monolith)<br>Compose several Next.js apps into a single deployable monolith | 0.1.0-alpha.1 | [85f8959](https://github.com/fairgarden/monolith/commit/85f89597f738a21c06d3d005ff24fa9fc31b67d9) — unreleased, after v0.1.0-alpha.0 | `packages/monolith` |
+| [`@fairgarden/monolith`](https://github.com/fairgarden/monolith)<br>Compose several Next.js apps into a single deployable monolith | 0.1.0-alpha.1 | [5274438](https://github.com/fairgarden/monolith/commit/5274438fa051e5c37767de62eeae6e21d6ee8a33) — unreleased, after v0.1.0-alpha.0 | `packages/monolith` |
 | [`@fairgarden/policy`](https://github.com/fairgarden/policy)<br>An organization's policy as Open Policy Agent bundles: built in layers from the repository, run in process, disclosed to members, every decision recorded | 0.1.0-alpha.0 | [5aeadc9](https://github.com/fairgarden/policy/commit/5aeadc9532119a389e788ce8a21e5922ff318775) — untagged | `packages/policy` |
 
 A module pinned at a commit rather than a tag is being shipped ahead of
