@@ -10,8 +10,8 @@ Version **26.12.01-alpha.0**
 
 | Module | Version | Pinned at | Path |
 | --- | --- | --- | --- |
-| [`@fairgarden/id`](https://github.com/fairgarden/id) | 0.1.0-alpha.0 | [2e62c5c](https://github.com/fairgarden/id/commit/2e62c5c3f7c179cb9d5333ead7c6b798b2729d39) — untagged | `apps/id` |
-| [`@fairgarden/members`](https://github.com/fairgarden/members) | 0.1.0-alpha.0 | [46221e7](https://github.com/fairgarden/members/commit/46221e717eb21e6fc50860ea99db0cde9b76c988) — untagged | `apps/members` |
+| [`@fairgarden/id`](https://github.com/fairgarden/id) | 0.1.0-alpha.0 | [26c3a3d](https://github.com/fairgarden/id/commit/26c3a3d2e26d264cfce3db827986cae3f08bee95) — untagged | `apps/id` |
+| [`@fairgarden/members`](https://github.com/fairgarden/members) | 0.1.0-alpha.0 | [39c9d79](https://github.com/fairgarden/members/commit/39c9d7945588e00405cb60c5b1dc93669fb44e7d) — untagged | `apps/members` |
 | [`@fairgarden/design`](https://github.com/fairgarden/design)<br>FairGarden Design System | 0.1.0-alpha.4 | [3fb65f5](https://github.com/fairgarden/design/commit/3fb65f5d1fbb03f2654f4fc4586345cea0f571cb) — unreleased, after v0.1.0-alpha.3 | `packages/design` |
 | [`@fairgarden/distribution`](https://github.com/fairgarden/distribution)<br>Compose versioned modules into a distribution, and extend one distribution from another | 0.1.0-alpha.8 | [3850084](https://github.com/fairgarden/distribution/commit/3850084798f81c52b09e789913ea9fed8e3dc033) — unreleased, after v0.1.0-alpha.7 | `packages/distribution` |
 | [`@fairgarden/indicators`](https://github.com/fairgarden/indicators)<br>Put locale, preferences and flags into the path, so every variant of a Next.js page is a static cache key | 0.1.0-alpha.2 | [7317674](https://github.com/fairgarden/indicators/commit/7317674b0ff3b33708d0f25189589077a4ac8fae) — unreleased, after v0.1.0-alpha.1 | `packages/indicators` |
