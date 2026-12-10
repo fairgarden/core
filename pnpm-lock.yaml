@@ -378,6 +378,9 @@ importers:
       '@fairgarden/distribution':
         specifier: workspace:*
         version: link:../../packages/distribution
+      '@fairgarden/indicators':
+        specifier: workspace:*
+        version: link:../../packages/indicators
       '@fairgarden/monolith':
         specifier: workspace:*
         version: link:../../packages/monolith
