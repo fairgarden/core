@@ -39,5 +39,5 @@ overrides:
   "@fairgarden/distribution-docs>@fairgarden/design": "^0.1.0-alpha.3"
   "@fairgarden/monolith-docs>@fairgarden/design": "^0.1.0-alpha.3"
   "@fairgarden/indicators-docs>@fairgarden/design": "^0.1.0-alpha.3"
-  "@fairgarden/localization-docs>@fairgarden/design": "0.1.0-0.canary.10"
+  "@fairgarden/localization-docs>@fairgarden/design": "0.1.0-0.canary.11"
 # fg:overrides:end
