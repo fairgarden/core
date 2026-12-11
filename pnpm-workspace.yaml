@@ -27,6 +27,7 @@ overrides:
   "@fairgarden/distribution": "workspace:*"
   "@fairgarden/id": "workspace:*"
   "@fairgarden/indicators": "workspace:*"
+  "@fairgarden/localization": "workspace:*"
   "@fairgarden/members": "workspace:*"
   "@fairgarden/monolith": "workspace:*"
   "@fairgarden/policy": "workspace:*"
@@ -38,4 +39,5 @@ overrides:
   "@fairgarden/distribution-docs>@fairgarden/design": "^0.1.0-alpha.3"
   "@fairgarden/monolith-docs>@fairgarden/design": "^0.1.0-alpha.3"
   "@fairgarden/indicators-docs>@fairgarden/design": "^0.1.0-alpha.3"
+  "@fairgarden/localization-docs>@fairgarden/design": "0.1.0-0.canary.10"
 # fg:overrides:end

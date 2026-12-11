@@ -19,3 +19,6 @@
 [submodule "apps/members"]
 	path = apps/members
 	url = https://github.com/fairgarden/members.git
+[submodule "packages/localization"]
+	path = packages/localization
+	url = https://github.com/fairgarden/localization
