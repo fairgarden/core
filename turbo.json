@@ -36,7 +36,8 @@
         "content/**",
         "data/**",
         "utils/**",
-        "icons/**"
+        "icons/**",
+        "email/**"
       ]
     },
     "lint": {
