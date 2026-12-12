@@ -4,6 +4,8 @@
 
 - `@fairgarden/design` 0.1.0-alpha.3 → 0.1.0-alpha.4 ([release notes](https://github.com/fairgarden/design/releases/tag/v0.1.0-alpha.4))
 - `@fairgarden/localization` 0.1.0-alpha.0 added, from [fairgarden/localization](https://github.com/fairgarden/localization)
+- `@fairgarden/indicators` 0.1.0-alpha.1 → 0.1.0-alpha.2 ([release notes](https://github.com/fairgarden/indicators/releases/tag/v0.1.0-alpha.2))
+- `@fairgarden/localization` 0.1.0-alpha.0 → 0.1.0-alpha.1 ([release notes](https://github.com/fairgarden/localization/releases/tag/v0.1.0-alpha.1))
 
 ## 26.09.01-alpha.0
 
