@@ -10,9 +10,9 @@ Version **26.12.01-alpha.0**
 
 | Module | Version | Pinned at | Path |
 | --- | --- | --- | --- |
-| [`@fairgarden/id`](https://github.com/fairgarden/id) | 0.1.0-alpha.0 | [9ade11f](https://github.com/fairgarden/id/commit/9ade11f203888ae4887a62545520a7c347f64ab3) — untagged | `apps/id` |
-| [`@fairgarden/members`](https://github.com/fairgarden/members) | 0.1.0-alpha.0 | [ea739a7](https://github.com/fairgarden/members/commit/ea739a7a59c972beff6ac375c41ef097ab21dbca) — untagged | `apps/members` |
-| [`@fairgarden/design`](https://github.com/fairgarden/design)<br>FairGarden Design System | 0.1.0-alpha.5 | [9fbb24d](https://github.com/fairgarden/design/commit/9fbb24dfd6b306fbd79ae6b4e365773a2b47d565) — unreleased, after v0.1.0-alpha.4 | `packages/design` |
+| [`@fairgarden/id`](https://github.com/fairgarden/id) | 0.1.0-alpha.0 | [b47faa6](https://github.com/fairgarden/id/commit/b47faa6ba8b5a1388bb06afde627de0f966bce0f) — untagged | `apps/id` |
+| [`@fairgarden/members`](https://github.com/fairgarden/members) | 0.1.0-alpha.0 | [84aad55](https://github.com/fairgarden/members/commit/84aad55ec3704d8977ff95d480111ea3e9a62ae5) — untagged | `apps/members` |
+| [`@fairgarden/design`](https://github.com/fairgarden/design)<br>FairGarden Design System | 0.1.0-alpha.5 | [11b7b61](https://github.com/fairgarden/design/commit/11b7b6114b6b9f59e3249ef9a954fc600200326e) — unreleased, after v0.1.0-alpha.4 | `packages/design` |
 | [`@fairgarden/distribution`](https://github.com/fairgarden/distribution)<br>Compose versioned modules into a distribution, and extend one distribution from another | 0.1.0-alpha.8 | [74b29ea](https://github.com/fairgarden/distribution/commit/74b29eaf417aa721917aad0af332c1f31259b058) — unreleased, after v0.1.0-alpha.7 | `packages/distribution` |
 | [`@fairgarden/indicators`](https://github.com/fairgarden/indicators)<br>Put locale, preferences and flags into the path, so every variant of a Next.js page is a static cache key | 0.1.0-alpha.2 | [v0.1.0-alpha.2](https://github.com/fairgarden/indicators/tree/v0.1.0-alpha.2) | `packages/indicators` |
 | [`@fairgarden/localization`](https://github.com/fairgarden/localization)<br>Fluent translations for React: compiled at build time, typed from the source locale, formatted on the server | 0.1.0-alpha.1 | [v0.1.0-alpha.1](https://github.com/fairgarden/localization/tree/v0.1.0-alpha.1) | `packages/localization` |
