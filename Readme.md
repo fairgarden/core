@@ -10,8 +10,8 @@ Version **26.12.01-alpha.0**
 
 | Module | Version | Pinned at | Path |
 | --- | --- | --- | --- |
-| [`@fairgarden/id`](https://github.com/fairgarden/id) | 0.1.0-alpha.0 | [535d76c](https://github.com/fairgarden/id/commit/535d76c7dfffea44bafe7083380e595ecb8dfc70) — untagged | `apps/id` |
-| [`@fairgarden/members`](https://github.com/fairgarden/members) | 0.1.0-alpha.0 | [93b7e0e](https://github.com/fairgarden/members/commit/93b7e0e1fdcd750ab2ef50f5cf526764cadd6638) — untagged | `apps/members` |
+| [`@fairgarden/id`](https://github.com/fairgarden/id) | 0.1.0-alpha.0 | [8f13d64](https://github.com/fairgarden/id/commit/8f13d64239a9d09557c1b8f94dcf7fd28dddab9c) — untagged | `apps/id` |
+| [`@fairgarden/members`](https://github.com/fairgarden/members) | 0.1.0-alpha.0 | [ac9d9b4](https://github.com/fairgarden/members/commit/ac9d9b46d16015ecb8edc6cd3508691eb745c1da) — untagged | `apps/members` |
 | [`@fairgarden/design`](https://github.com/fairgarden/design)<br>FairGarden Design System | 0.1.0-alpha.5 | [915526c](https://github.com/fairgarden/design/commit/915526c80a79876fdf3c121c1f454aaa1e81c120) — unreleased, after v0.1.0-alpha.4 | `packages/design` |
 | [`@fairgarden/distribution`](https://github.com/fairgarden/distribution)<br>Compose versioned modules into a distribution, and extend one distribution from another | 0.1.0-alpha.8 | [74b29ea](https://github.com/fairgarden/distribution/commit/74b29eaf417aa721917aad0af332c1f31259b058) — unreleased, after v0.1.0-alpha.7 | `packages/distribution` |
 | [`@fairgarden/indicators`](https://github.com/fairgarden/indicators)<br>Put locale, preferences and flags into the path, so every variant of a Next.js page is a static cache key | 0.1.0-alpha.2 | [v0.1.0-alpha.2](https://github.com/fairgarden/indicators/tree/v0.1.0-alpha.2) | `packages/indicators` |
@@ -94,8 +94,12 @@ Both builds then migrate the databases of what they built, with
 On Vercel that happens in a production build, and in a preview build only once
 `FG_MIGRATE=build` is set for Preview — which is right when each preview has a
 database of its own. Anywhere else it takes `FG_MIGRATE=build` too, so a local
-`pnpm build` leaves your databases alone. Vercel's Build Command has to be
-`pnpm build` for this to run.
+`pnpm build` leaves your databases alone.
+
+Each app's `vercel.json` has the commands for a Vercel project whose Root
+Directory is that app: `apps/monolith` for the monolith, or `apps/id` and
+`apps/members` for a project each. They install from this root, so an app gets
+this repository's modules and policies rather than its own lockfile's.
 
 ### Testing
 
