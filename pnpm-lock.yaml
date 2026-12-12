@@ -172,8 +172,8 @@ overrides:
   '@fairgarden/monolith': workspace:*
   '@fairgarden/policy': workspace:*
   '@fairgarden/policy-docs>@fairgarden/design': ^0.1.0-alpha.3
-  '@fairgarden/id-docs>@fairgarden/design': ^0.1.0-alpha.3
-  '@fairgarden/members-docs>@fairgarden/design': ^0.1.0-alpha.3
+  '@fairgarden/id-docs>@fairgarden/design': 0.1.0-alpha.3
+  '@fairgarden/members-docs>@fairgarden/design': 0.1.0-alpha.3
   '@fairgarden/distribution-docs>@fairgarden/design': ^0.1.0-alpha.3
   '@fairgarden/monolith-docs>@fairgarden/design': ^0.1.0-alpha.3
   '@fairgarden/indicators-docs>@fairgarden/design': ^0.1.0-alpha.3
@@ -317,7 +317,7 @@ importers:
         specifier: ^1.9.0
         version: 1.9.0(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@fairgarden/design':
-        specifier: ^0.1.0-alpha.3
+        specifier: 0.1.0-alpha.3
         version: 0.1.0-alpha.3(@base-ui/react@1.9.0(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@fairgarden/docs@0.13.4(@types/react@19.3.3)(next@16.5.0(@babel/core@7.29.7(supports-color@10.2.2))(@playwright/test@1.65.2)(@types/node@26.6.11)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(prettier@3.10.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@10.2.2)(typescript@6.0.3))(@protomaps/basemaps@5.7.2)(@types/react@19.3.3)(maplibre-gl@6.11.1)(pmtiles@4.5.0)(react-dom@19.3.1(react@19.3.1))(react-is@16.13.1)(react@19.3.1)(redux@5.0.1)
       '@fairgarden/docs':
         specifier: ^0.13.4
@@ -478,7 +478,7 @@ importers:
         specifier: ^1.9.0
         version: 1.9.0(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@fairgarden/design':
-        specifier: ^0.1.0-alpha.3
+        specifier: 0.1.0-alpha.3
         version: 0.1.0-alpha.3(@base-ui/react@1.9.0(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@fairgarden/docs@0.13.4(@types/react@19.3.3)(next@16.5.0(@babel/core@7.29.7(supports-color@10.2.2))(@playwright/test@1.65.2)(@types/node@26.6.11)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(prettier@3.10.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@10.2.2)(typescript@6.0.3))(@protomaps/basemaps@5.7.2)(@types/react@19.3.3)(maplibre-gl@6.11.1)(pmtiles@4.5.0)(react-dom@19.3.1(react@19.3.1))(react-is@16.13.1)(react@19.3.1)(redux@5.0.1)
       '@fairgarden/docs':
         specifier: ^0.13.4

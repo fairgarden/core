@@ -34,8 +34,8 @@ overrides:
   # The docs sites are built on the published design system, not this
   # checkout of it. fg-dist keeps these lines when it rewrites the block.
   "@fairgarden/policy-docs>@fairgarden/design": "^0.1.0-alpha.3"
-  "@fairgarden/id-docs>@fairgarden/design": "^0.1.0-alpha.3"
-  "@fairgarden/members-docs>@fairgarden/design": "^0.1.0-alpha.3"
+  "@fairgarden/id-docs>@fairgarden/design": "0.1.0-alpha.3"
+  "@fairgarden/members-docs>@fairgarden/design": "0.1.0-alpha.3"
   "@fairgarden/distribution-docs>@fairgarden/design": "^0.1.0-alpha.3"
   "@fairgarden/monolith-docs>@fairgarden/design": "^0.1.0-alpha.3"
   "@fairgarden/indicators-docs>@fairgarden/design": "^0.1.0-alpha.3"

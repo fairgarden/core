@@ -16,7 +16,7 @@
     "@electric-sql/pglite-socket": "^0.3.1",
     "@fairgarden/id": "0.1.0-alpha.0",
     "@fairgarden/indicators": "workspace:0.1.0-alpha.0",
-    "@fairgarden/localization": "0.1.0-0.canary.2 || ^0.1.0-alpha.0",
+    "@fairgarden/localization": "^0.1.0-alpha.0",
     "@fairgarden/members": "0.1.0-alpha.0",
     "@fairgarden/monolith": "workspace:0.1.0-alpha.0",
     "classnames": "^2.5.1",
