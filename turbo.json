@@ -104,11 +104,18 @@
         "^build",
         "@fairgarden/core-policies#build"
       ],
+      "inputs": [
+        "$TURBO_DEFAULT$",
+        "$TURBO_ROOT$/brand/**"
+      ],
       "outputs": [
         ".next/**",
         "!.next/cache/**",
         "dist/**",
         ".policy/**"
+      ],
+      "env": [
+        "FG_ID_NAME"
       ]
     },
     "@fairgarden/members#build": {
@@ -121,12 +128,19 @@
         "!.next/cache/**",
         "dist/**",
         ".policy/**"
+      ],
+      "env": [
+        "FG_MEMBERS_ID_URL"
       ]
     },
     "@fairgarden/core-monolith#build": {
       "dependsOn": [
         "^build:libs",
         "@fairgarden/core-policies#build"
+      ],
+      "inputs": [
+        "$TURBO_DEFAULT$",
+        "$TURBO_ROOT$/brand/**"
       ],
       "outputs": [
         ".next/**",
@@ -135,6 +149,10 @@
         ".policy/**",
         "app/**",
         "pages/**"
+      ],
+      "env": [
+        "FG_ID_NAME",
+        "FG_MEMBERS_ID_URL"
       ]
     },
     "@fairgarden/id#dev": {
