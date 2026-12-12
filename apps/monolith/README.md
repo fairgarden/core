@@ -1,4 +1,4 @@
-# Fair Garden Monolith
+# FairGarden Monolith
 
 Combines all the applications into a single monolithic Next.js application:
 id at `/id` and members at `/members`, on <http://localhost:3000>. Run it from
