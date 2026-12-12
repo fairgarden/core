@@ -171,13 +171,13 @@ overrides:
   '@fairgarden/members': workspace:*
   '@fairgarden/monolith': workspace:*
   '@fairgarden/policy': workspace:*
-  '@fairgarden/policy-docs>@fairgarden/design': ^0.1.0-alpha.3
-  '@fairgarden/id-docs>@fairgarden/design': ^0.1.0-alpha.3
-  '@fairgarden/members-docs>@fairgarden/design': ^0.1.0-alpha.3
-  '@fairgarden/distribution-docs>@fairgarden/design': ^0.1.0-alpha.3
-  '@fairgarden/monolith-docs>@fairgarden/design': ^0.1.0-alpha.3
-  '@fairgarden/indicators-docs>@fairgarden/design': ^0.1.0-alpha.3
-  '@fairgarden/localization-docs>@fairgarden/design': 0.1.0-0.canary.11
+  '@fairgarden/policy-docs>@fairgarden/design': ^0.1.0-alpha.4
+  '@fairgarden/id-docs>@fairgarden/design': ^0.1.0-alpha.4
+  '@fairgarden/members-docs>@fairgarden/design': ^0.1.0-alpha.4
+  '@fairgarden/distribution-docs>@fairgarden/design': ^0.1.0-alpha.4
+  '@fairgarden/monolith-docs>@fairgarden/design': ^0.1.0-alpha.4
+  '@fairgarden/indicators-docs>@fairgarden/design': ^0.1.0-alpha.4
+  '@fairgarden/localization-docs>@fairgarden/design': ^0.1.0-alpha.4
 
 importers:
 
@@ -204,6 +204,9 @@ importers:
       '@fairgarden/indicators':
         specifier: workspace:*
         version: link:../../packages/indicators
+      '@fairgarden/localization':
+        specifier: workspace:*
+        version: link:../../packages/localization
       '@fairgarden/monolith':
         specifier: workspace:*
         version: link:../../packages/monolith
@@ -314,11 +317,11 @@ importers:
         specifier: ^1.9.0
         version: 1.9.0(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@fairgarden/design':
-        specifier: ^0.1.0-alpha.3
-        version: 0.1.0-alpha.3(@base-ui/react@1.9.0(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@fairgarden/docs@0.13.4(@types/react@19.3.3)(next@16.5.0(@babel/core@7.29.7(supports-color@10.2.2))(@playwright/test@1.65.2)(@types/node@26.6.11)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(prettier@3.10.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@10.2.2)(typescript@6.0.3))(@protomaps/basemaps@5.7.2)(@types/react@19.3.3)(maplibre-gl@6.11.1)(pmtiles@4.5.0)(react-dom@19.3.1(react@19.3.1))(react-is@16.13.1)(react@19.3.1)(redux@5.0.1)
+        specifier: ^0.1.0-alpha.4
+        version: 0.1.0-alpha.4(@base-ui/react@1.9.0(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@fairgarden/docs@0.14.0-canary.1(@types/react@19.3.3)(next@16.5.0(@babel/core@7.29.7(supports-color@10.2.2))(@playwright/test@1.65.2)(@types/node@26.6.11)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(prettier@3.10.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@10.2.2)(typescript@6.0.3))(@protomaps/basemaps@5.7.2)(@types/react@19.3.3)(maplibre-gl@6.11.1)(pmtiles@4.5.0)(react-dom@19.3.1(react@19.3.1))(react-email@6.11.19(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@10.2.2))(react-is@16.13.1)(react@19.3.1)(redux@5.0.1)
       '@fairgarden/docs':
-        specifier: ^0.13.4
-        version: 0.13.4(@types/react@19.3.3)(next@16.5.0(@babel/core@7.29.7(supports-color@10.2.2))(@playwright/test@1.65.2)(@types/node@26.6.11)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(prettier@3.10.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@10.2.2)(typescript@6.0.3)
+        specifier: ^0.14.0-canary.1
+        version: 0.14.0-canary.1(@types/react@19.3.3)(next@16.5.0(@babel/core@7.29.7(supports-color@10.2.2))(@playwright/test@1.65.2)(@types/node@26.6.11)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(prettier@3.10.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@10.2.2)(typescript@6.0.3)
       next:
         specifier: ^16.5.0
         version: 16.5.0(@babel/core@7.29.7(supports-color@10.2.2))(@playwright/test@1.65.2)(@types/node@26.6.11)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -383,6 +386,9 @@ importers:
       '@fairgarden/indicators':
         specifier: workspace:*
         version: link:../../packages/indicators
+      '@fairgarden/localization':
+        specifier: workspace:*
+        version: link:../../packages/localization
       '@fairgarden/monolith':
         specifier: workspace:*
         version: link:../../packages/monolith
@@ -472,11 +478,11 @@ importers:
         specifier: ^1.9.0
         version: 1.9.0(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@fairgarden/design':
-        specifier: ^0.1.0-alpha.3
-        version: 0.1.0-alpha.3(@base-ui/react@1.9.0(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@fairgarden/docs@0.13.4(@types/react@19.3.3)(next@16.5.0(@babel/core@7.29.7(supports-color@10.2.2))(@playwright/test@1.65.2)(@types/node@26.6.11)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(prettier@3.10.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@10.2.2)(typescript@6.0.3))(@protomaps/basemaps@5.7.2)(@types/react@19.3.3)(maplibre-gl@6.11.1)(pmtiles@4.5.0)(react-dom@19.3.1(react@19.3.1))(react-is@16.13.1)(react@19.3.1)(redux@5.0.1)
+        specifier: ^0.1.0-alpha.4
+        version: 0.1.0-alpha.4(@base-ui/react@1.9.0(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@fairgarden/docs@0.14.0-canary.1(@types/react@19.3.3)(next@16.5.0(@babel/core@7.29.7(supports-color@10.2.2))(@playwright/test@1.65.2)(@types/node@26.6.11)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(prettier@3.10.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@10.2.2)(typescript@6.0.3))(@protomaps/basemaps@5.7.2)(@types/react@19.3.3)(maplibre-gl@6.11.1)(pmtiles@4.5.0)(react-dom@19.3.1(react@19.3.1))(react-email@6.11.19(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@10.2.2))(react-is@16.13.1)(react@19.3.1)(redux@5.0.1)
       '@fairgarden/docs':
-        specifier: ^0.13.4
-        version: 0.13.4(@types/react@19.3.3)(next@16.5.0(@babel/core@7.29.7(supports-color@10.2.2))(@playwright/test@1.65.2)(@types/node@26.6.11)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(prettier@3.10.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@10.2.2)(typescript@6.0.3)
+        specifier: ^0.14.0-canary.1
+        version: 0.14.0-canary.1(@types/react@19.3.3)(next@16.5.0(@babel/core@7.29.7(supports-color@10.2.2))(@playwright/test@1.65.2)(@types/node@26.6.11)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(prettier@3.10.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@10.2.2)(typescript@6.0.3)
       next:
         specifier: ^16.5.0
         version: 16.5.0(@babel/core@7.29.7(supports-color@10.2.2))(@playwright/test@1.65.2)(@types/node@26.6.11)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -541,6 +547,9 @@ importers:
       '@fairgarden/indicators':
         specifier: workspace:*
         version: link:../../packages/indicators
+      '@fairgarden/localization':
+        specifier: workspace:*
+        version: link:../../packages/localization
       '@fairgarden/members':
         specifier: workspace:*
         version: link:../members
@@ -623,7 +632,7 @@ importers:
         version: link:../distribution
       '@fairgarden/docs':
         specifier: ^0.14.0-canary.1
-        version: 0.14.0-canary.1(@types/react@19.3.3)(next@16.3.6(@babel/core@7.29.7(supports-color@10.2.2))(@playwright/test@1.65.2)(@types/node@26.6.11)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(prettier@3.10.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@10.2.2)(typescript@6.0.3)
+        version: 0.14.0-canary.1(@types/react@19.3.3)(next@16.5.0(@babel/core@7.29.7(supports-color@10.2.2))(@playwright/test@1.65.2)(@types/node@26.6.11)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(prettier@3.10.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@10.2.2)(typescript@6.0.3)
       '@material-symbols/svg-400':
         specifier: ^0.50.0
         version: 0.50.0
@@ -690,6 +699,9 @@ importers:
       maplibre-gl:
         specifier: ^6.21.0
         version: 6.21.0(@types/react@19.3.3)(immer@11.1.18)(react@19.3.1)(use-sync-external-store@1.7.0(react@19.3.1))
+      next:
+        specifier: ^16.5.0
+        version: 16.5.0(@babel/core@7.29.7(supports-color@10.2.2))(@playwright/test@1.65.2)(@types/node@26.6.11)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       open-props:
         specifier: ^1.7.23
         version: 1.7.23
@@ -879,11 +891,11 @@ importers:
         specifier: ^1.9.0
         version: 1.9.0(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@fairgarden/design':
-        specifier: ^0.1.0-alpha.3
-        version: 0.1.0-alpha.3(@base-ui/react@1.9.0(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@fairgarden/docs@0.13.4(@types/react@19.3.3)(next@16.5.0(@babel/core@7.29.7(supports-color@10.2.2))(@playwright/test@1.65.2)(@types/node@26.6.11)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(prettier@3.10.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@10.2.2)(typescript@6.0.3))(@protomaps/basemaps@5.7.2)(@types/react@19.3.3)(maplibre-gl@6.11.1)(pmtiles@4.5.0)(react-dom@19.3.1(react@19.3.1))(react-is@16.13.1)(react@19.3.1)(redux@5.0.1)
+        specifier: ^0.1.0-alpha.4
+        version: 0.1.0-alpha.4(@base-ui/react@1.9.0(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@fairgarden/docs@0.14.0-canary.1(@types/react@19.3.3)(next@16.5.0(@babel/core@7.29.7(supports-color@10.2.2))(@playwright/test@1.65.2)(@types/node@26.6.11)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(prettier@3.10.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@10.2.2)(typescript@6.0.3))(@protomaps/basemaps@5.7.2)(@types/react@19.3.3)(maplibre-gl@6.11.1)(pmtiles@4.5.0)(react-dom@19.3.1(react@19.3.1))(react-email@6.11.19(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@10.2.2))(react-is@16.13.1)(react@19.3.1)(redux@5.0.1)
       '@fairgarden/docs':
-        specifier: ^0.13.4
-        version: 0.13.4(@types/react@19.3.3)(next@16.5.0(@babel/core@7.29.7(supports-color@10.2.2))(@playwright/test@1.65.2)(@types/node@26.6.11)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(prettier@3.10.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@10.2.2)(typescript@6.0.3)
+        specifier: ^0.14.0-canary.1
+        version: 0.14.0-canary.1(@types/react@19.3.3)(next@16.5.0(@babel/core@7.29.7(supports-color@10.2.2))(@playwright/test@1.65.2)(@types/node@26.6.11)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(prettier@3.10.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@10.2.2)(typescript@6.0.3)
       next:
         specifier: ^16.5.0
         version: 16.5.0(@babel/core@7.29.7(supports-color@10.2.2))(@playwright/test@1.65.2)(@types/node@26.6.11)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -973,11 +985,11 @@ importers:
         specifier: ^1.9.0
         version: 1.9.0(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@fairgarden/design':
-        specifier: ^0.1.0-alpha.3
-        version: 0.1.0-alpha.3(@base-ui/react@1.9.0(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@fairgarden/docs@0.13.4(@types/react@19.3.3)(next@16.5.0(@babel/core@7.29.7(supports-color@10.2.2))(@playwright/test@1.65.2)(@types/node@26.6.11)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(prettier@3.10.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@10.2.2)(typescript@6.0.3))(@protomaps/basemaps@5.7.2)(@types/react@19.3.3)(maplibre-gl@6.11.1)(pmtiles@4.5.0)(react-dom@19.3.1(react@19.3.1))(react-is@16.13.1)(react@19.3.1)(redux@5.0.1)
+        specifier: ^0.1.0-alpha.4
+        version: 0.1.0-alpha.4(@base-ui/react@1.9.0(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@fairgarden/docs@0.14.0-canary.1(@types/react@19.3.3)(next@16.5.0(@babel/core@7.29.7(supports-color@10.2.2))(@playwright/test@1.65.2)(@types/node@26.6.11)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(prettier@3.10.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@10.2.2)(typescript@6.0.3))(@protomaps/basemaps@5.7.2)(@types/react@19.3.3)(maplibre-gl@6.11.1)(pmtiles@4.5.0)(react-dom@19.3.1(react@19.3.1))(react-email@6.11.19(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@10.2.2))(react-is@16.13.1)(react@19.3.1)(redux@5.0.1)
       '@fairgarden/docs':
-        specifier: ^0.13.4
-        version: 0.13.4(@types/react@19.3.3)(next@16.5.0(@babel/core@7.29.7(supports-color@10.2.2))(@playwright/test@1.65.2)(@types/node@26.6.11)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(prettier@3.10.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@10.2.2)(typescript@6.0.3)
+        specifier: ^0.14.0-canary.1
+        version: 0.14.0-canary.1(@types/react@19.3.3)(next@16.5.0(@babel/core@7.29.7(supports-color@10.2.2))(@playwright/test@1.65.2)(@types/node@26.6.11)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(prettier@3.10.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@10.2.2)(typescript@6.0.3)
       '@fairgarden/indicators':
         specifier: workspace:*
         version: link:..
@@ -1086,8 +1098,8 @@ importers:
         specifier: ^1.9.0
         version: 1.9.0(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@fairgarden/design':
-        specifier: 0.1.0-0.canary.11
-        version: 0.1.0-0.canary.11(@base-ui/react@1.9.0(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@fairgarden/docs@0.14.0-canary.1(@types/react@19.3.3)(next@16.5.0(@babel/core@7.29.7(supports-color@10.2.2))(@playwright/test@1.65.2)(@types/node@26.6.11)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(prettier@3.10.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@10.2.2)(typescript@6.0.3))(@protomaps/basemaps@5.7.2)(@types/react@19.3.3)(maplibre-gl@6.11.1)(pmtiles@4.5.0)(react-dom@19.3.1(react@19.3.1))(react-email@6.11.19(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@10.2.2))(react-is@16.13.1)(react@19.3.1)(redux@5.0.1)
+        specifier: ^0.1.0-alpha.4
+        version: 0.1.0-alpha.4(@base-ui/react@1.9.0(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@fairgarden/docs@0.14.0-canary.1(@types/react@19.3.3)(next@16.5.0(@babel/core@7.29.7(supports-color@10.2.2))(@playwright/test@1.65.2)(@types/node@26.6.11)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(prettier@3.10.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@10.2.2)(typescript@6.0.3))(@protomaps/basemaps@5.7.2)(@types/react@19.3.3)(maplibre-gl@6.11.1)(pmtiles@4.5.0)(react-dom@19.3.1(react@19.3.1))(react-email@6.11.19(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@10.2.2))(react-is@16.13.1)(react@19.3.1)(redux@5.0.1)
       '@fairgarden/docs':
         specifier: ^0.14.0-canary.1
         version: 0.14.0-canary.1(@types/react@19.3.3)(next@16.5.0(@babel/core@7.29.7(supports-color@10.2.2))(@playwright/test@1.65.2)(@types/node@26.6.11)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(prettier@3.10.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@10.2.2)(typescript@6.0.3)
@@ -1208,11 +1220,11 @@ importers:
         specifier: ^1.9.0
         version: 1.9.0(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@fairgarden/design':
-        specifier: ^0.1.0-alpha.3
-        version: 0.1.0-alpha.3(@base-ui/react@1.9.0(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@fairgarden/docs@0.13.4(@types/react@19.3.3)(next@16.5.0(@babel/core@7.29.7(supports-color@10.2.2))(@playwright/test@1.65.2)(@types/node@26.6.11)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(prettier@3.10.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@10.2.2)(typescript@6.0.3))(@protomaps/basemaps@5.7.2)(@types/react@19.3.3)(maplibre-gl@6.11.1)(pmtiles@4.5.0)(react-dom@19.3.1(react@19.3.1))(react-is@16.13.1)(react@19.3.1)(redux@5.0.1)
+        specifier: ^0.1.0-alpha.4
+        version: 0.1.0-alpha.4(@base-ui/react@1.9.0(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@fairgarden/docs@0.14.0-canary.1(@types/react@19.3.3)(next@16.5.0(@babel/core@7.29.7(supports-color@10.2.2))(@playwright/test@1.65.2)(@types/node@26.6.11)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(prettier@3.10.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@10.2.2)(typescript@6.0.3))(@protomaps/basemaps@5.7.2)(@types/react@19.3.3)(maplibre-gl@6.11.1)(pmtiles@4.5.0)(react-dom@19.3.1(react@19.3.1))(react-email@6.11.19(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@10.2.2))(react-is@16.13.1)(react@19.3.1)(redux@5.0.1)
       '@fairgarden/docs':
-        specifier: ^0.13.4
-        version: 0.13.4(@types/react@19.3.3)(next@16.5.0(@babel/core@7.29.7(supports-color@10.2.2))(@playwright/test@1.65.2)(@types/node@26.6.11)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(prettier@3.10.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@10.2.2)(typescript@6.0.3)
+        specifier: ^0.14.0-canary.1
+        version: 0.14.0-canary.1(@types/react@19.3.3)(next@16.5.0(@babel/core@7.29.7(supports-color@10.2.2))(@playwright/test@1.65.2)(@types/node@26.6.11)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(prettier@3.10.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@10.2.2)(typescript@6.0.3)
       next:
         specifier: ^16.5.0
         version: 16.5.0(@babel/core@7.29.7(supports-color@10.2.2))(@playwright/test@1.65.2)(@types/node@26.6.11)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -1306,11 +1318,11 @@ importers:
         specifier: ^1.9.0
         version: 1.9.0(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@fairgarden/design':
-        specifier: ^0.1.0-alpha.3
-        version: 0.1.0-alpha.3(@base-ui/react@1.9.0(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@fairgarden/docs@0.13.4(@types/react@19.3.3)(next@16.5.0(@babel/core@7.29.7(supports-color@10.2.2))(@playwright/test@1.65.2)(@types/node@26.6.11)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(prettier@3.10.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@10.2.2)(typescript@6.0.3))(@protomaps/basemaps@5.7.2)(@types/react@19.3.3)(maplibre-gl@6.11.1)(pmtiles@4.5.0)(react-dom@19.3.1(react@19.3.1))(react-is@16.13.1)(react@19.3.1)(redux@5.0.1)
+        specifier: ^0.1.0-alpha.4
+        version: 0.1.0-alpha.4(@base-ui/react@1.9.0(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@fairgarden/docs@0.14.0-canary.1(@types/react@19.3.3)(next@16.5.0(@babel/core@7.29.7(supports-color@10.2.2))(@playwright/test@1.65.2)(@types/node@26.6.11)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(prettier@3.10.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@10.2.2)(typescript@6.0.3))(@protomaps/basemaps@5.7.2)(@types/react@19.3.3)(maplibre-gl@6.11.1)(pmtiles@4.5.0)(react-dom@19.3.1(react@19.3.1))(react-email@6.11.19(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@10.2.2))(react-is@16.13.1)(react@19.3.1)(redux@5.0.1)
       '@fairgarden/docs':
-        specifier: ^0.13.4
-        version: 0.13.4(@types/react@19.3.3)(next@16.5.0(@babel/core@7.29.7(supports-color@10.2.2))(@playwright/test@1.65.2)(@types/node@26.6.11)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(prettier@3.10.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@10.2.2)(typescript@6.0.3)
+        specifier: ^0.14.0-canary.1
+        version: 0.14.0-canary.1(@types/react@19.3.3)(next@16.5.0(@babel/core@7.29.7(supports-color@10.2.2))(@playwright/test@1.65.2)(@types/node@26.6.11)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(prettier@3.10.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@10.2.2)(typescript@6.0.3)
       next:
         specifier: ^16.5.0
         version: 16.5.0(@babel/core@7.29.7(supports-color@10.2.2))(@playwright/test@1.65.2)(@types/node@26.6.11)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -2140,8 +2152,8 @@ packages:
     resolution: {integrity: sha512-IkO+/KEUvwbVpiURZg+P7zF74z5Jxe0UgJxVni+RtoHQ6IZieXaO02kmadomap/q+l6bc/jdPGGqTjhuZnuz1Q==}
     engines: {node: ^20.19.0 || ^22.13.0 || >=24}
 
-  '@fairgarden/design@0.1.0-0.canary.11':
-    resolution: {integrity: sha512-m271qzIkE1kz2knAWprbWMVFFFPZHjwdK7RTa9xquUpWdaZLSvejT65yZca5yKp08y60Q8gYTXYgiAwGl1ZemQ==}
+  '@fairgarden/design@0.1.0-alpha.4':
+    resolution: {integrity: sha512-2nsptOiWonIbgoApRW1ZEpO7NmMkP23CtW5NGlcgtGbMqcqTNnEuIrRsoidFCZXQfyy0YISVlQkmoZ8tikc9uw==}
     peerDependencies:
       '@base-ui/react': ^1.8.0
       '@fairgarden/docs': ^0.14.0-canary.1
@@ -2161,45 +2173,6 @@ packages:
       pmtiles:
         optional: true
       react-email:
-        optional: true
-
-  '@fairgarden/design@0.1.0-alpha.3':
-    resolution: {integrity: sha512-X6i0RCdjAwaIZSuaOmZx82Q8LAc5CJdc41LKwJ9st4RCnAzmKvxR/L+eHtgrPKepNTXGhmGygjRKcwIbxSNzEA==}
-    peerDependencies:
-      '@base-ui/react': ^1.8.0
-      '@fairgarden/docs': ^0.13.4-canary.18
-      '@protomaps/basemaps': ^5.7.2
-      maplibre-gl: ^6.11.1
-      pmtiles: ^4.5.0
-      react: ^19
-      react-dom: ^19
-    peerDependenciesMeta:
-      '@fairgarden/docs':
-        optional: true
-      '@protomaps/basemaps':
-        optional: true
-      maplibre-gl:
-        optional: true
-      pmtiles:
-        optional: true
-
-  '@fairgarden/docs@0.13.4':
-    resolution: {integrity: sha512-p5FD2MvN9/c7uUwnM6PuNJvPchvd+mf1LILrq86pq6THyj/xDdZ35j3rfHH1L2CF5flKaTEj7JdAvEgEFZoS4g==}
-    engines: {node: '>=22.18.0'}
-    hasBin: true
-    peerDependencies:
-      '@types/react': ^17.0.0 || ^18.0.0 || ^19.0.0
-      next: ^15.0.0 || ^16.0.0
-      prettier: ^3.0.0
-      react: ^17.0.0 || ^18.0.0 || ^19.0.0
-      react-dom: ^17.0.0 || ^18.0.0 || ^19.0.0
-      typescript: ^6.0.2
-    peerDependenciesMeta:
-      '@types/react':
-        optional: true
-      next:
-        optional: true
-      prettier:
         optional: true
 
   '@fairgarden/docs@0.14.0-canary.1':
@@ -2560,9 +2533,6 @@ packages:
       '@emnapi/core': ^1.7.1 || ^2.0.0-alpha.4
       '@emnapi/runtime': ^1.7.1 || ^2.0.0-alpha.4
 
-  '@next/env@16.3.6':
-    resolution: {integrity: sha512-x9Vblze1EbtltQYnNH38xCPWU3TVfBd1eXqA3+w9+BTpedkkdNpAaltXlGQ/nsc1+E0mVTNrtcbX3GoO09zeLQ==}
-
   '@next/env@16.5.0':
     resolution: {integrity: sha512-OjJ76ZNpTqioAHu8DI2MEx5J0hmHwaRHq/rN7KHb0HkjNiryFwvcQ+6hg3WrrFaIBrA7CyyeYm0Sbsy2FQw5uA==}
 
@@ -2647,22 +2617,10 @@ packages:
       '@next/safe-image-optimization-wasm32':
         optional: true
 
-  '@next/swc-darwin-arm64@16.3.6':
-    resolution: {integrity: sha512-E/7GEqaUkt8mk/T8v9lAnrhzR06kdq1ZBkC12F8tAMkdIadwNp3H1KqHynDHrpcTlGCUdq/qu6vUL2aYVyYBdw==}
-    engines: {node: '>= 10'}
-    cpu: [arm64]
-    os: [darwin]
-
   '@next/swc-darwin-arm64@16.5.0':
     resolution: {integrity: sha512-Bi33Vc53rj+ufWkp6cNQJZF0ipyBgSytN1+Be7DMO0z1XQndl51W8t2gVbxAMQCebpaVLbDvUKDSRIkJ+mT96Q==}
     engines: {node: '>= 10'}
     cpu: [arm64]
-    os: [darwin]
-
-  '@next/swc-darwin-x64@16.3.6':
-    resolution: {integrity: sha512-yBE893/nDWTlaiBD1p+qgt7NUen4U5R6FXyH0s67Npq1S3E0cVSef1WIXC2xBRgQvwAvJq6DnS6Y6PrY0cy4Ew==}
-    engines: {node: '>= 10'}
-    cpu: [x64]
     os: [darwin]
 
   '@next/swc-darwin-x64@16.5.0':
@@ -2671,26 +2629,12 @@ packages:
     cpu: [x64]
     os: [darwin]
 
-  '@next/swc-linux-arm64-gnu@16.3.6':
-    resolution: {integrity: sha512-KJDpjBqBPYlvkivmyrp+Qys6k/7ksbqGQvRVc6ZEGfR+cjQxx+nUkJaWmNZJsmoOrqYNbaXByF8wa0lBwDhB3Q==}
-    engines: {node: '>= 10'}
-    cpu: [arm64]
-    os: [linux]
-    libc: [glibc]
-
   '@next/swc-linux-arm64-gnu@16.5.0':
     resolution: {integrity: sha512-brm9ei8qi+z3LyWsdZOSjOLxdhq0ohUYL1aDG7ERwawJECCPeejMzVGEVrG6L40A5JHpkARq4gl/PBUzaRizmw==}
     engines: {node: '>= 10'}
     cpu: [arm64]
     os: [linux]
     libc: [glibc]
-
-  '@next/swc-linux-arm64-musl@16.3.6':
-    resolution: {integrity: sha512-mqNg2K+hvWskSRb/QM+Ix412DvBsuSF0XV+frTSw5vmoucNnIlynFwKYew8D01bfATErMOM7Bujrf0BA5DRKFA==}
-    engines: {node: '>= 10'}
-    cpu: [arm64]
-    os: [linux]
-    libc: [musl]
 
   '@next/swc-linux-arm64-musl@16.5.0':
     resolution: {integrity: sha512-FflgsUED69t0wt5+Iu0nnQXEvRYum9A8KvJgZCelvILYMke4W/XkZ/uVBcGvLw29kan/n0jCEhCQ7qsUBovXLg==}
@@ -2699,26 +2643,12 @@ packages:
     os: [linux]
     libc: [musl]
 
-  '@next/swc-linux-x64-gnu@16.3.6':
-    resolution: {integrity: sha512-nFncBNGAYouRHjRVaITs9beZRfhX4ssVwpnvPIAbkZVH6LtGoAVlH4bJ8Cnf9SOo9bsXgPFer/GdHtEE3JNOkw==}
-    engines: {node: '>= 10'}
-    cpu: [x64]
-    os: [linux]
-    libc: [glibc]
-
   '@next/swc-linux-x64-gnu@16.5.0':
     resolution: {integrity: sha512-v7d+ytOVCwFs4cFUwkpl0naczJw1WeML23JUUPf5Db7Q0bqGAAh5bmdQJTDyYmCUMkH3x8YY9wVkJCQR35Wmww==}
     engines: {node: '>= 10'}
     cpu: [x64]
     os: [linux]
     libc: [glibc]
-
-  '@next/swc-linux-x64-musl@16.3.6':
-    resolution: {integrity: sha512-5Mf3cHDGR/Iz0ng2Bj3zUR3p5QS9YK3Hn2QiAfavFmyF48zwThAjpFoiTKNIcOHLYS4zEk+gzyJ/9deQ2ZB8yQ==}
-    engines: {node: '>= 10'}
-    cpu: [x64]
-    os: [linux]
-    libc: [musl]
 
   '@next/swc-linux-x64-musl@16.5.0':
     resolution: {integrity: sha512-WPirUqmwM9WcBn7J1hVNrr4/Gfm0XOw1Lgbir2xGYOPEJXSOgIGMdDCIfoQr90VL65SwIZcx3ms+IqJO4xf5Gg==}
@@ -2727,22 +2657,10 @@ packages:
     os: [linux]
     libc: [musl]
 
-  '@next/swc-win32-arm64-msvc@16.3.6':
-    resolution: {integrity: sha512-0jkJy0C2kbrJWTk4YLa3xk80pVBpx8FCHJym7CnUfDAXe/FWv5qT7SQJbR0KuemyxaEDlEx5WT4VQJoTW+/9Qw==}
-    engines: {node: '>= 10'}
-    cpu: [arm64]
-    os: [win32]
-
   '@next/swc-win32-arm64-msvc@16.5.0':
     resolution: {integrity: sha512-xVIZ30JBomw8NbR4EYAAUNtgA62AAvrYA1R4f280tcC/tXspirpg2v/Gj8Q9NPnC5vARwJsC2uGjqTNds2Q8cw==}
     engines: {node: '>= 10'}
     cpu: [arm64]
-    os: [win32]
-
-  '@next/swc-win32-x64-msvc@16.3.6':
-    resolution: {integrity: sha512-/YXjI1e5OXcZ7YpxRwgP/1jAV/SBKTzeVKqN2mk7mLpcICsyn3Gl5+dIfDTJp70M0ccMhyMMRso4v6mPDCGepg==}
-    engines: {node: '>= 10'}
-    cpu: [x64]
     os: [win32]
 
   '@next/swc-win32-x64-msvc@16.5.0':
@@ -3022,9 +2940,6 @@ packages:
 
   '@standard-schema/utils@0.3.0':
     resolution: {integrity: sha512-e7Mew686owMaPJVNNLs55PUvgz371nKgwsc4vxE49zsODpJEnxgxRo2y/OKrqueavXgZNMDVj3DdHFlaSAeU8g==}
-
-  '@swc/helpers@0.5.23':
-    resolution: {integrity: sha512-5lSsMOTXURePglDfvuAQUqkGek9Hg2kksOYay2m0+XR++b2NWYL/4sWyuvVBIs8oKnJaxkdi9whaL/sqN13afw==}
 
   '@swc/helpers@0.5.24':
     resolution: {integrity: sha512-6tcXo4kA8HgGO7AVmawB57RYi/piBPYVHVcO6dXjX+SZw8GoHmi262sp4v2Ha2kNP9Cx84qei27yT+fjS1lxgg==}
@@ -5351,27 +5266,6 @@ packages:
     resolution: {integrity: sha512-+EUsqGPLsM+j/zdChZjsnX51g4XrHFOIXwfnCVPGlQk/k5giakcKsuxCObBRu6DSm9opw/O6slWbJdghQM4bBg==}
     engines: {node: '>= 0.6'}
 
-  next@16.3.6:
-    resolution: {integrity: sha512-L+otWM/aQbYTx98aZhgEoMb4bZAXx1YVW4UMA/vuCyCoWG5HJyZUili8QAkqzrcC+5///tsz3s0M+SlyB5bLMw==}
-    engines: {node: '>=20.9.0'}
-    hasBin: true
-    peerDependencies:
-      '@opentelemetry/api': ^1.1.0
-      '@playwright/test': ^1.51.1
-      babel-plugin-react-compiler: '*'
-      react: ^18.2.0 || 19.0.0-rc-de68d2f4-20241204 || ^19.0.0
-      react-dom: ^18.2.0 || 19.0.0-rc-de68d2f4-20241204 || ^19.0.0
-      sass: ^1.3.0
-    peerDependenciesMeta:
-      '@opentelemetry/api':
-        optional: true
-      '@playwright/test':
-        optional: true
-      babel-plugin-react-compiler:
-        optional: true
-      sass:
-        optional: true
-
   next@16.5.0:
     resolution: {integrity: sha512-L3GsRCRxyxzQS7TSkr/rHY65hUg7v/GdHEhyHuXJ0SSFkCTbL492gk2OUUVZc6+2hIUIdn6WTaFuTH+LogRFNw==}
     engines: {node: '>=20.9.0'}
@@ -7255,7 +7149,7 @@ snapshots:
       '@eslint/core': 1.2.1
       levn: 0.4.1
 
-  '@fairgarden/design@0.1.0-0.canary.11(@base-ui/react@1.9.0(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@fairgarden/docs@0.14.0-canary.1(@types/react@19.3.3)(next@16.5.0(@babel/core@7.29.7(supports-color@10.2.2))(@playwright/test@1.65.2)(@types/node@26.6.11)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(prettier@3.10.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@10.2.2)(typescript@6.0.3))(@protomaps/basemaps@5.7.2)(@types/react@19.3.3)(maplibre-gl@6.11.1)(pmtiles@4.5.0)(react-dom@19.3.1(react@19.3.1))(react-email@6.11.19(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@10.2.2))(react-is@16.13.1)(react@19.3.1)(redux@5.0.1)':
+  '@fairgarden/design@0.1.0-alpha.4(@base-ui/react@1.9.0(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@fairgarden/docs@0.14.0-canary.1(@types/react@19.3.3)(next@16.5.0(@babel/core@7.29.7(supports-color@10.2.2))(@playwright/test@1.65.2)(@types/node@26.6.11)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(prettier@3.10.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@10.2.2)(typescript@6.0.3))(@protomaps/basemaps@5.7.2)(@types/react@19.3.3)(maplibre-gl@6.11.1)(pmtiles@4.5.0)(react-dom@19.3.1(react@19.3.1))(react-email@6.11.19(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@10.2.2))(react-is@16.13.1)(react@19.3.1)(redux@5.0.1)':
     dependencies:
       '@base-ui/react': 1.9.0(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@fontsource-variable/figtree': 5.3.0
@@ -7276,135 +7170,6 @@ snapshots:
       - '@types/react'
       - react-is
       - redux
-
-  '@fairgarden/design@0.1.0-alpha.3(@base-ui/react@1.9.0(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@fairgarden/docs@0.13.4(@types/react@19.3.3)(next@16.5.0(@babel/core@7.29.7(supports-color@10.2.2))(@playwright/test@1.65.2)(@types/node@26.6.11)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(prettier@3.10.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@10.2.2)(typescript@6.0.3))(@protomaps/basemaps@5.7.2)(@types/react@19.3.3)(maplibre-gl@6.11.1)(pmtiles@4.5.0)(react-dom@19.3.1(react@19.3.1))(react-is@16.13.1)(react@19.3.1)(redux@5.0.1)':
-    dependencies:
-      '@base-ui/react': 1.9.0(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@fontsource-variable/figtree': 5.3.0
-      '@fontsource-variable/fraunces': 5.3.0
-      '@fontsource-variable/source-serif-4': 5.3.1
-      '@fontsource/ibm-plex-mono': 5.3.0
-      class-variance-authority: 0.7.1
-      react: 19.3.1
-      react-dom: 19.3.1(react@19.3.1)
-      recharts: 3.11.3(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react-is@16.13.1)(react@19.3.1)(redux@5.0.1)
-    optionalDependencies:
-      '@fairgarden/docs': 0.13.4(@types/react@19.3.3)(next@16.5.0(@babel/core@7.29.7(supports-color@10.2.2))(@playwright/test@1.65.2)(@types/node@26.6.11)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(prettier@3.10.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@10.2.2)(typescript@6.0.3)
-      '@protomaps/basemaps': 5.7.2
-      maplibre-gl: 6.11.1
-      pmtiles: 4.5.0
-    transitivePeerDependencies:
-      - '@types/react'
-      - react-is
-      - redux
-
-  '@fairgarden/docs@0.13.4(@types/react@19.3.3)(next@16.5.0(@babel/core@7.29.7(supports-color@10.2.2))(@playwright/test@1.65.2)(@types/node@26.6.11)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(prettier@3.10.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@10.2.2)(typescript@6.0.3)':
-    dependencies:
-      '@babel/runtime': 7.29.7
-      '@csstools/postcss-light-dark-function': 3.0.4(postcss@8.5.34)
-      '@csstools/postcss-relative-color-syntax': 4.0.12(postcss@8.5.34)
-      '@csstools/postcss-stepped-value-functions': 5.0.6(postcss@8.5.34)
-      '@orama/orama': 3.1.18
-      '@orama/plugin-qps': 3.1.18
-      '@orama/stemmers': 3.1.18
-      '@orama/stopwords': 3.1.18
-      '@wooorm/starry-night': 3.11.0
-      autoprefixer: 10.6.1(postcss@8.5.34)
-      chalk: 5.6.2
-      clipboard-copy: 4.0.1
-      es-toolkit: 1.52.0
-      fflate: 0.8.3
-      hast-util-to-jsx-runtime: 2.3.6(supports-color@10.2.2)
-      hast-util-to-text: 4.0.2
-      icss-utils: 5.1.0(postcss@8.5.34)
-      import-meta-resolve: 4.2.0
-      jiti: 2.7.0
-      jsondiffpatch: 0.7.6
-      kebab-case: 2.0.2
-      lz-string: 1.5.0
-      path-module: 0.1.2
-      postcss: 8.5.34
-      postcss-modules-extract-imports: 3.1.0(postcss@8.5.34)
-      postcss-modules-local-by-default: 4.2.0(postcss@8.5.34)
-      postcss-modules-scope: 3.2.1(postcss@8.5.34)
-      postcss-modules-values: 4.0.0(postcss@8.5.34)
-      proper-lockfile: 4.1.2
-      react: 19.3.1
-      react-dom: 19.3.1(react@19.3.1)
-      remark-gfm: 4.0.1(supports-color@10.2.2)
-      remark-mdx: 3.1.1(supports-color@10.2.2)
-      remark-parse: 11.0.0(supports-color@10.2.2)
-      remark-stringify: 11.0.0
-      remark-typography: 0.7.3
-      sucrase: 3.35.1
-      typescript: 6.0.3
-      typescript-api-extractor: 1.0.0-beta.3(typescript@6.0.3)
-      uint8-to-base64: 0.2.1
-      unified: 11.0.5
-      unist-util-visit: 5.1.0
-      vscode-oniguruma: 2.0.1
-      yargs: 18.2.0
-      zx: 8.8.5
-    optionalDependencies:
-      '@types/react': 19.3.3
-      next: 16.5.0(@babel/core@7.29.7(supports-color@10.2.2))(@playwright/test@1.65.2)(@types/node@26.6.11)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      prettier: 3.10.2
-    transitivePeerDependencies:
-      - supports-color
-
-  '@fairgarden/docs@0.14.0-canary.1(@types/react@19.3.3)(next@16.3.6(@babel/core@7.29.7(supports-color@10.2.2))(@playwright/test@1.65.2)(@types/node@26.6.11)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(prettier@3.10.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@10.2.2)(typescript@6.0.3)':
-    dependencies:
-      '@babel/runtime': 7.29.7
-      '@csstools/postcss-light-dark-function': 3.0.4(postcss@8.5.34)
-      '@csstools/postcss-relative-color-syntax': 4.0.12(postcss@8.5.34)
-      '@csstools/postcss-stepped-value-functions': 5.0.6(postcss@8.5.34)
-      '@orama/orama': 3.1.18
-      '@orama/plugin-qps': 3.1.18
-      '@orama/stemmers': 3.1.18
-      '@orama/stopwords': 3.1.18
-      '@wooorm/starry-night': 3.11.0
-      autoprefixer: 10.6.1(postcss@8.5.34)
-      chalk: 5.6.2
-      clipboard-copy: 4.0.1
-      es-toolkit: 1.52.0
-      fflate: 0.8.3
-      hast-util-to-jsx-runtime: 2.3.6(supports-color@10.2.2)
-      hast-util-to-text: 4.0.2
-      icss-utils: 5.1.0(postcss@8.5.34)
-      import-meta-resolve: 4.2.0
-      jiti: 2.7.0
-      jsondiffpatch: 0.7.6
-      kebab-case: 2.0.2
-      lz-string: 1.5.0
-      path-module: 0.1.2
-      postcss: 8.5.34
-      postcss-modules-extract-imports: 3.1.0(postcss@8.5.34)
-      postcss-modules-local-by-default: 4.2.0(postcss@8.5.34)
-      postcss-modules-scope: 3.2.1(postcss@8.5.34)
-      postcss-modules-values: 4.0.0(postcss@8.5.34)
-      proper-lockfile: 4.1.2
-      react: 19.3.1
-      react-dom: 19.3.1(react@19.3.1)
-      remark-gfm: 4.0.1(supports-color@10.2.2)
-      remark-mdx: 3.1.1(supports-color@10.2.2)
-      remark-parse: 11.0.0(supports-color@10.2.2)
-      remark-stringify: 11.0.0
-      remark-typography: 0.7.3
-      sucrase: 3.35.1
-      typescript: 6.0.3
-      typescript-api-extractor: 1.0.0-beta.3(typescript@6.0.3)
-      uint8-to-base64: 0.2.1
-      unified: 11.0.5
-      unist-util-visit: 5.1.0
-      vscode-oniguruma: 2.0.1
-      yargs: 18.2.0
-      zx: 8.8.5
-    optionalDependencies:
-      '@types/react': 19.3.3
-      next: 16.3.6(@babel/core@7.29.7(supports-color@10.2.2))(@playwright/test@1.65.2)(@types/node@26.6.11)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      prettier: 3.10.2
-    transitivePeerDependencies:
-      - supports-color
 
   '@fairgarden/docs@0.14.0-canary.1(@types/react@19.3.3)(next@16.5.0(@babel/core@7.29.7(supports-color@10.2.2))(@playwright/test@1.65.2)(@types/node@26.6.11)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(prettier@3.10.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@10.2.2)(typescript@6.0.3)':
     dependencies:
@@ -7778,9 +7543,6 @@ snapshots:
       '@tybys/wasm-util': 0.10.4
     optional: true
 
-  '@next/env@16.3.6':
-    optional: true
-
   '@next/env@16.5.0': {}
 
   '@next/eslint-plugin-next@16.5.0(eslint@10.16.0(jiti@2.7.0)(supports-color@10.2.2))':
@@ -7844,49 +7606,25 @@ snapshots:
       '@next/safe-image-optimization-win32-arm64-msvc': 0.0.5
       '@next/safe-image-optimization-win32-x64-msvc': 0.0.5
 
-  '@next/swc-darwin-arm64@16.3.6':
-    optional: true
-
   '@next/swc-darwin-arm64@16.5.0':
-    optional: true
-
-  '@next/swc-darwin-x64@16.3.6':
     optional: true
 
   '@next/swc-darwin-x64@16.5.0':
     optional: true
 
-  '@next/swc-linux-arm64-gnu@16.3.6':
-    optional: true
-
   '@next/swc-linux-arm64-gnu@16.5.0':
-    optional: true
-
-  '@next/swc-linux-arm64-musl@16.3.6':
     optional: true
 
   '@next/swc-linux-arm64-musl@16.5.0':
     optional: true
 
-  '@next/swc-linux-x64-gnu@16.3.6':
-    optional: true
-
   '@next/swc-linux-x64-gnu@16.5.0':
-    optional: true
-
-  '@next/swc-linux-x64-musl@16.3.6':
     optional: true
 
   '@next/swc-linux-x64-musl@16.5.0':
     optional: true
 
-  '@next/swc-win32-arm64-msvc@16.3.6':
-    optional: true
-
   '@next/swc-win32-arm64-msvc@16.5.0':
-    optional: true
-
-  '@next/swc-win32-x64-msvc@16.3.6':
     optional: true
 
   '@next/swc-win32-x64-msvc@16.5.0':
@@ -8160,11 +7898,6 @@ snapshots:
   '@standard-schema/spec@1.1.0': {}
 
   '@standard-schema/utils@0.3.0': {}
-
-  '@swc/helpers@0.5.23':
-    dependencies:
-      tslib: 2.9.1
-    optional: true
 
   '@swc/helpers@0.5.24': {}
 
@@ -11016,33 +10749,6 @@ snapshots:
   natural-compare@1.4.0: {}
 
   negotiator@0.6.3: {}
-
-  next@16.3.6(@babel/core@7.29.7(supports-color@10.2.2))(@playwright/test@1.65.2)(@types/node@26.6.11)(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
-    dependencies:
-      '@next/env': 16.3.6
-      '@swc/helpers': 0.5.23
-      baseline-browser-mapping: 2.11.25
-      caniuse-lite: 1.0.30001810
-      postcss: 8.5.23
-      react: 19.3.1
-      react-dom: 19.3.1(react@19.3.1)
-      styled-jsx: 5.1.6(@babel/core@7.29.7(supports-color@10.2.2))(react@19.3.1)
-    optionalDependencies:
-      '@next/swc-darwin-arm64': 16.3.6
-      '@next/swc-darwin-x64': 16.3.6
-      '@next/swc-linux-arm64-gnu': 16.3.6
-      '@next/swc-linux-arm64-musl': 16.3.6
-      '@next/swc-linux-x64-gnu': 16.3.6
-      '@next/swc-linux-x64-musl': 16.3.6
-      '@next/swc-win32-arm64-msvc': 16.3.6
-      '@next/swc-win32-x64-msvc': 16.3.6
-      '@playwright/test': 1.65.2
-      sharp: 0.35.6(@types/node@26.6.11)
-    transitivePeerDependencies:
-      - '@babel/core'
-      - '@types/node'
-      - babel-plugin-macros
-    optional: true
 
   next@16.5.0(@babel/core@7.29.7(supports-color@10.2.2))(@playwright/test@1.65.2)(@types/node@26.6.11)(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
     dependencies:
