@@ -2,6 +2,8 @@
 
 ## 26.12.01-alpha.0
 
+- `@fairgarden/design` 0.1.0-alpha.3 → 0.1.0-alpha.4 ([release notes](https://github.com/fairgarden/design/releases/tag/v0.1.0-alpha.4))
+
 ## 26.09.01-alpha.0
 
 - `@fairgarden/id` 0.1.0-alpha.0 added, from [fairgarden/id](https://github.com/fairgarden/id)
