@@ -63,6 +63,14 @@
       ],
       "cache": false
     },
+    "@fairgarden/certification#test:e2e": {
+      "dependsOn": [
+        "^build",
+        "@fairgarden/id#test:e2e",
+        "@fairgarden/members#test:e2e"
+      ],
+      "cache": false
+    },
     "@fairgarden/core-policies#build": {
       "dependsOn": [
         "^build"
@@ -123,13 +131,20 @@
         "^build",
         "@fairgarden/core-policies#build"
       ],
+      "inputs": [
+        "$TURBO_DEFAULT$",
+        "$TURBO_ROOT$/brand/**"
+      ],
       "outputs": [
         ".next/**",
         "!.next/cache/**",
         "dist/**",
-        ".policy/**"
+        ".policy/**",
+        "public/brand/**"
       ],
       "env": [
+        "FG_BRAND_DIR",
+        "FG_ID_NAME",
         "FG_MEMBERS_ID_URL"
       ]
     },
@@ -148,9 +163,11 @@
         "dist/**",
         ".policy/**",
         "app/**",
-        "pages/**"
+        "pages/**",
+        "public/brand/**"
       ],
       "env": [
+        "FG_BRAND_DIR",
         "FG_ID_NAME",
         "FG_MEMBERS_ID_URL"
       ]

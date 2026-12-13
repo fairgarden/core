@@ -19,6 +19,7 @@
     "lint": "turbo run lint",
     "test": "turbo run test",
     "test:e2e": "turbo run test:e2e",
+    "certify": "turbo run build --filter=@fairgarden/certification --output-logs=errors-only && node packages/certification/dist/cli.js",
     "canary": "node packages/distribution/src/cli.ts canary",
     "next-version": "node packages/distribution/src/cli.ts next-version",
     "release:check": "node packages/distribution/src/cli.ts release --check",

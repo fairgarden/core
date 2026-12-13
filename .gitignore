@@ -1,5 +1,8 @@
 node_modules
 .turbo
 
+# what fg-certify found
+certification-report
+
 # fg-policy keygen: a private key belongs in a secret, never here
 *signing-key.pem

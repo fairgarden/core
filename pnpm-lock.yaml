@@ -163,6 +163,7 @@ settings:
   excludeLinksFromLockfile: false
 
 overrides:
+  '@fairgarden/certification': workspace:*
   '@fairgarden/design': workspace:*
   '@fairgarden/distribution': workspace:*
   '@fairgarden/id': workspace:*
@@ -178,6 +179,7 @@ overrides:
   '@fairgarden/monolith-docs>@fairgarden/design': ^0.1.0-alpha.4
   '@fairgarden/indicators-docs>@fairgarden/design': ^0.1.0-alpha.4
   '@fairgarden/localization-docs>@fairgarden/design': ^0.1.0-alpha.4
+  '@fairgarden/certification-docs>@fairgarden/design': ^0.1.0-alpha.4
 
 importers:
 
@@ -243,6 +245,9 @@ importers:
       oidc-provider:
         specifier: ^9.16.0
         version: 9.16.0(supports-color@10.2.2)
+      openid-client:
+        specifier: ^6.9.1
+        version: 6.9.1
       pg:
         specifier: ^8.23.1
         version: 8.23.1
@@ -304,9 +309,6 @@ importers:
       eslint-plugin-no-relative-import-paths:
         specifier: ^1.7.3
         version: 1.7.3
-      openid-client:
-        specifier: ^6.9.1
-        version: 6.9.1
       react-aria-components:
         specifier: ^1.23.0
         version: 1.23.0(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -602,6 +604,98 @@ importers:
       eslint-config-next:
         specifier: ^16.5.0
         version: 16.5.0(@typescript-eslint/parser@8.70.1(eslint@10.16.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3))(eslint@10.16.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)
+      typescript:
+        specifier: ^6.0.3
+        version: 6.0.3
+
+  packages/certification:
+    dependencies:
+      '@fairgarden/distribution':
+        specifier: workspace:*
+        version: link:../distribution
+      '@playwright/test':
+        specifier: ^1.65.2
+        version: 1.65.2
+      jose:
+        specifier: ^6.3.0
+        version: 6.3.0
+      openid-client:
+        specifier: ^6.9.1
+        version: 6.9.1
+    devDependencies:
+      '@types/node':
+        specifier: ^26.6.11
+        version: 26.6.11
+      '@typescript-eslint/eslint-plugin':
+        specifier: ^8.74.0
+        version: 8.74.0(@typescript-eslint/parser@8.74.0(eslint@10.16.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3))(eslint@10.16.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)
+      '@typescript-eslint/parser':
+        specifier: ^8.74.0
+        version: 8.74.0(eslint@10.16.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)
+      eslint:
+        specifier: ^10.16.0
+        version: 10.16.0(jiti@2.7.0)(supports-color@10.2.2)
+      typescript:
+        specifier: ^6.0.3
+        version: 6.0.3
+
+  packages/certification/docs:
+    dependencies:
+      '@base-ui/react':
+        specifier: ^1.9.0
+        version: 1.9.0(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@fairgarden/design':
+        specifier: ^0.1.0-alpha.4
+        version: 0.1.0-alpha.4(@base-ui/react@1.9.0(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@fairgarden/docs@0.14.0-canary.1(@types/react@19.3.3)(next@16.5.0(@babel/core@7.29.7(supports-color@10.2.2))(@playwright/test@1.65.2)(@types/node@26.6.11)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(prettier@3.10.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@10.2.2)(typescript@6.0.3))(@protomaps/basemaps@5.7.2)(@types/react@19.3.3)(maplibre-gl@6.11.1)(pmtiles@4.5.0)(react-dom@19.3.1(react@19.3.1))(react-email@6.11.19(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@10.2.2))(react-is@16.13.1)(react@19.3.1)(redux@5.0.1)
+      '@fairgarden/docs':
+        specifier: ^0.14.0-canary.1
+        version: 0.14.0-canary.1(@types/react@19.3.3)(next@16.5.0(@babel/core@7.29.7(supports-color@10.2.2))(@playwright/test@1.65.2)(@types/node@26.6.11)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(prettier@3.10.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@10.2.2)(typescript@6.0.3)
+      next:
+        specifier: ^16.5.0
+        version: 16.5.0(@babel/core@7.29.7(supports-color@10.2.2))(@playwright/test@1.65.2)(@types/node@26.6.11)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      react:
+        specifier: ^19.3.1
+        version: 19.3.1
+      react-dom:
+        specifier: ^19.3.1
+        version: 19.3.1(react@19.3.1)
+    devDependencies:
+      '@mdx-js/loader':
+        specifier: ^3.1.1
+        version: 3.1.1(supports-color@10.2.2)
+      '@mdx-js/react':
+        specifier: ^3.1.1
+        version: 3.1.1(@types/react@19.3.3)(react@19.3.1)
+      '@next/mdx':
+        specifier: ^16.5.0
+        version: 16.5.0(@mdx-js/loader@3.1.1(supports-color@10.2.2))(@mdx-js/react@3.1.1(@types/react@19.3.3)(react@19.3.1))
+      '@types/mdx':
+        specifier: ^2.0.14
+        version: 2.0.14
+      '@types/node':
+        specifier: ^26.6.11
+        version: 26.6.11
+      '@types/react':
+        specifier: ^19.3.3
+        version: 19.3.3
+      '@types/react-dom':
+        specifier: ^19.3.0
+        version: 19.3.0(@types/react@19.3.3)
+      eslint:
+        specifier: ^10.16.0
+        version: 10.16.0(jiti@2.7.0)(supports-color@10.2.2)
+      eslint-config-next:
+        specifier: ^16.5.0
+        version: 16.5.0(@typescript-eslint/parser@8.74.0(eslint@10.16.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3))(eslint@10.16.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)
+      prettier:
+        specifier: ^3.10.2
+        version: 3.10.2
+      rehype-slug:
+        specifier: ^6.0.0
+        version: 6.0.0
+      remark-gfm:
+        specifier: ^4.0.1
+        version: 4.0.1(supports-color@10.2.2)
       typescript:
         specifier: ^6.0.3
         version: 6.0.3

@@ -1,0 +1,59 @@
+name: Certification
+
+# Every app together, built for production, as the two kinds of deployment run
+# them. Each app's own tests, against stand-ins for the others, are in its
+# repository.
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+
+permissions: {}
+
+concurrency:
+  group: certification-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  distribution:
+    name: Modules together, ${{ matrix.mode }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: read
+    strategy:
+      fail-fast: false
+      matrix:
+        mode: [modular, monolith]
+    steps:
+      - name: Checkout
+        uses: actions/checkout@df4cb1c069e1874edd31b4311f1884172cec0e10 # v6.0.3
+        with:
+          persist-credentials: false
+          submodules: true
+
+      # Pin these to a commit sha once Renovate is watching the repository.
+      - uses: pnpm/action-setup@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Install
+        run: pnpm install --frozen-lockfile
+
+      - name: Install the browser
+        run: pnpm --filter @fairgarden/certification exec playwright install --with-deps chromium
+
+      - name: Test the modules with one another
+        run: pnpm certify distribution --mode ${{ matrix.mode }}
+
+      - name: Keep the traces
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: certification-${{ matrix.mode }}
+          path: certification-report
+          retention-days: 7
