@@ -56,3 +56,6 @@ CLAUDE.md
 
 # embedded development databases, when not the apps' own
 /.data
+
+# withBrand: the logos this was built with
+/public/brand

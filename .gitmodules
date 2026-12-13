@@ -22,3 +22,6 @@
 [submodule "packages/localization"]
 	path = packages/localization
 	url = https://github.com/fairgarden/localization
+[submodule "packages/certification"]
+	path = packages/certification
+	url = https://github.com/fairgarden/certification.git

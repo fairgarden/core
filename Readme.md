@@ -10,12 +10,13 @@ Version **26.12.01-alpha.0**
 
 | Module | Version | Pinned at | Path |
 | --- | --- | --- | --- |
-| [`@fairgarden/id`](https://github.com/fairgarden/id) | 0.1.0-alpha.0 | [e897bf9](https://github.com/fairgarden/id/commit/e897bf9aa7a28ee45fc0247d05323411a6ed2c2a) — untagged | `apps/id` |
-| [`@fairgarden/members`](https://github.com/fairgarden/members) | 0.1.0-alpha.0 | [1f06a03](https://github.com/fairgarden/members/commit/1f06a03d8a77f86a3516f39fce87c9428ace7ce0) — untagged | `apps/members` |
+| [`@fairgarden/id`](https://github.com/fairgarden/id) | 0.1.0-alpha.0 | [8d76668](https://github.com/fairgarden/id/commit/8d766682fb515d1f98f3a8634911c7de8af23247) — untagged | `apps/id` |
+| [`@fairgarden/members`](https://github.com/fairgarden/members) | 0.1.0-alpha.0 | [708a3fa](https://github.com/fairgarden/members/commit/708a3fa97844d16df5908dc99c430cef66f77380) — untagged | `apps/members` |
+| [`@fairgarden/certification`](https://github.com/fairgarden/certification)<br>Browser tests across a distribution's modules, as a monolith or each on its own, and the checks an app passes to be certified for FairGarden | 0.1.0-alpha.0 | [v0.1.0-alpha.0](https://github.com/fairgarden/certification/tree/v0.1.0-alpha.0) | `packages/certification` |
 | [`@fairgarden/design`](https://github.com/fairgarden/design)<br>FairGarden Design System | 0.1.0-alpha.5 | [v0.1.0-alpha.5](https://github.com/fairgarden/design/tree/v0.1.0-alpha.5) | `packages/design` |
-| [`@fairgarden/distribution`](https://github.com/fairgarden/distribution)<br>Compose versioned modules into a distribution, and extend one distribution from another | 0.1.0-alpha.8 | [74b29ea](https://github.com/fairgarden/distribution/commit/74b29eaf417aa721917aad0af332c1f31259b058) — unreleased, after v0.1.0-alpha.7 | `packages/distribution` |
+| [`@fairgarden/distribution`](https://github.com/fairgarden/distribution)<br>Compose versioned modules into a distribution, and extend one distribution from another | 0.1.0-alpha.9 | [v0.1.0-alpha.9](https://github.com/fairgarden/distribution/tree/v0.1.0-alpha.9) | `packages/distribution` |
 | [`@fairgarden/indicators`](https://github.com/fairgarden/indicators)<br>Put locale, preferences and flags into the path, so every variant of a Next.js page is a static cache key | 0.1.0-alpha.2 | [v0.1.0-alpha.2](https://github.com/fairgarden/indicators/tree/v0.1.0-alpha.2) | `packages/indicators` |
-| [`@fairgarden/localization`](https://github.com/fairgarden/localization)<br>Fluent translations for React: compiled at build time, typed from the source locale, formatted on the server | 0.1.0-alpha.1 | [v0.1.0-alpha.1](https://github.com/fairgarden/localization/tree/v0.1.0-alpha.1) | `packages/localization` |
+| [`@fairgarden/localization`](https://github.com/fairgarden/localization)<br>Fluent translations for React: compiled at build time, typed from the source locale, formatted on the server | 0.1.0-alpha.2 | [13d7ef4](https://github.com/fairgarden/localization/commit/13d7ef445d364f235544df6f1d8903870166763f) — unreleased, after v0.1.0-alpha.1 | `packages/localization` |
 | [`@fairgarden/monolith`](https://github.com/fairgarden/monolith)<br>Compose several Next.js apps into a single deployable monolith | 0.1.0-alpha.1 | [299346d](https://github.com/fairgarden/monolith/commit/299346d84c9be080f4bc19c2617796ffece916a4) — unreleased, after v0.1.0-alpha.0 | `packages/monolith` |
 | [`@fairgarden/policy`](https://github.com/fairgarden/policy)<br>An organization's policy as Open Policy Agent bundles: built in layers from the repository, run in process, disclosed to members, every decision recorded | 0.1.0-alpha.0 | [77794a1](https://github.com/fairgarden/policy/commit/77794a1f27df0dbd28b7708fe9dbcebcb2b13b58) — untagged | `packages/policy` |
 
@@ -65,7 +66,7 @@ Each app's `.env.development` points it at the others on their own ports;
 apps' embedded databases, so switching between them keeps your accounts.
 
 Neither builds the documentation sites. They have commands of their own, each
-site on its own port (3030–3036):
+site on its own port (3030–3038):
 
 ```bash
 pnpm docs:dev
@@ -104,8 +105,25 @@ this repository's modules and policies rather than its own lockfile's.
 ### Testing
 
 ```bash
-pnpm test
+pnpm test                   # each module's unit tests
+pnpm test:e2e               # each app's browser tests, then those across them
+pnpm certify distribution   # only those across them: every app together, as a
+                            # monolith and each on its own
 ```
+
+Each app's own browser tests use stand-ins for the others.
+[`packages/certification`](packages/certification) starts the real ones, built
+for production, and tests what crosses from one to another: one sign-in for
+every service, claims members keeps reaching a third, signing out of all of them.
+
+It also certifies an app somebody else made, before it is added here:
+
+```bash
+pnpm certify app apps/events
+```
+
+Its [readme](packages/certification/Readme.md) has what an app has to meet, and
+its docs how an app says what to check.
 
 ### Linting
 

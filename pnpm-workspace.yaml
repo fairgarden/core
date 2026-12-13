@@ -23,6 +23,7 @@ minimumReleaseAgeExclude:
 # ranges in each module stay honest for publishing; this is what stops them
 # being resolved from the registry once a submodule moves past them.
 overrides:
+  "@fairgarden/certification": "workspace:*"
   "@fairgarden/design": "workspace:*"
   "@fairgarden/distribution": "workspace:*"
   "@fairgarden/id": "workspace:*"
@@ -40,4 +41,5 @@ overrides:
   "@fairgarden/monolith-docs>@fairgarden/design": "^0.1.0-alpha.4"
   "@fairgarden/indicators-docs>@fairgarden/design": "^0.1.0-alpha.4"
   "@fairgarden/localization-docs>@fairgarden/design": "^0.1.0-alpha.4"
+  "@fairgarden/certification-docs>@fairgarden/design": "^0.1.0-alpha.4"
 # fg:overrides:end
