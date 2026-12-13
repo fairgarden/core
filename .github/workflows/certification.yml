@@ -50,6 +50,16 @@ jobs:
       - name: Test the modules with one another
         run: pnpm certify distribution --mode ${{ matrix.mode }}
 
+      # That each check finds what it is for: an app with nothing wrong passes
+      # them all, and one with something wrong for each is caught by each. On
+      # the apps built above, and in one kind of deployment, as the checks are
+      # the same in both.
+      - name: Test the checks themselves
+        if: matrix.mode == 'modular'
+        run: pnpm --filter @fairgarden/certification exec node --test test/e2e/certify.test.js
+        env:
+          CERTIFY_NO_BUILD: '1'
+
       - name: Keep the traces
         if: failure()
         uses: actions/upload-artifact@v4
