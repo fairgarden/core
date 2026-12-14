@@ -8,6 +8,15 @@
 - `@fairgarden/localization` 0.1.0-alpha.0 → 0.1.0-alpha.1 ([release notes](https://github.com/fairgarden/localization/releases/tag/v0.1.0-alpha.1))
 - `@fairgarden/design` 0.1.0-alpha.4 → 0.1.0-alpha.5 ([release notes](https://github.com/fairgarden/design/releases/tag/v0.1.0-alpha.5))
 - `@fairgarden/certification` 0.1.0-alpha.0 added, from [fairgarden/certification](https://github.com/fairgarden/certification)
+- `@fairgarden/design` 0.1.0-alpha.5 → 0.1.0-alpha.6 ([release notes](https://github.com/fairgarden/design/releases/tag/v0.1.0-alpha.6))
+- `@fairgarden/monolith` 0.1.0-alpha.0 → 0.1.0-alpha.1 ([release notes](https://github.com/fairgarden/monolith/releases/tag/v0.1.0-alpha.1))
+- `@fairgarden/certification` 0.1.0-alpha.0 → 0.1.0-alpha.1 ([release notes](https://github.com/fairgarden/certification/releases/tag/v0.1.0-alpha.1))
+- `@fairgarden/distribution` 0.1.0-alpha.2 → 0.1.0-alpha.9 (release notes: [0.1.0-alpha.3](https://github.com/fairgarden/distribution/releases/tag/v0.1.0-alpha.3), [0.1.0-alpha.4](https://github.com/fairgarden/distribution/releases/tag/v0.1.0-alpha.4), [0.1.0-alpha.5](https://github.com/fairgarden/distribution/releases/tag/v0.1.0-alpha.5), [0.1.0-alpha.6](https://github.com/fairgarden/distribution/releases/tag/v0.1.0-alpha.6), [0.1.0-alpha.7](https://github.com/fairgarden/distribution/releases/tag/v0.1.0-alpha.7), [0.1.0-alpha.8](https://github.com/fairgarden/distribution/releases/tag/v0.1.0-alpha.8), [0.1.0-alpha.9](https://github.com/fairgarden/distribution/releases/tag/v0.1.0-alpha.9))
+- `@fairgarden/id` 0.1.0-alpha.0 → 0.1.0-alpha.1 ([release notes](https://github.com/fairgarden/id/releases/tag/v0.1.0-alpha.1))
+- `@fairgarden/indicators` 0.1.0-alpha.2 → 0.1.0-alpha.3 ([release notes](https://github.com/fairgarden/indicators/releases/tag/v0.1.0-alpha.3))
+- `@fairgarden/localization` 0.1.0-alpha.1 → 0.1.0-alpha.2 ([release notes](https://github.com/fairgarden/localization/releases/tag/v0.1.0-alpha.2))
+- `@fairgarden/members` 0.1.0-alpha.0 → 0.1.0-alpha.1 ([release notes](https://github.com/fairgarden/members/releases/tag/v0.1.0-alpha.1))
+- `@fairgarden/policy` 0.1.0-alpha.0 → 0.1.0-alpha.1 ([release notes](https://github.com/fairgarden/policy/releases/tag/v0.1.0-alpha.1))
 
 ## 26.09.01-alpha.0
 
