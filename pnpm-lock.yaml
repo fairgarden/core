@@ -267,9 +267,6 @@ importers:
       '@fairgarden/design':
         specifier: workspace:*
         version: link:../../packages/design
-      '@material-symbols/font-600':
-        specifier: ^0.50.0
-        version: 0.50.0
       '@playwright/test':
         specifier: ^1.65.2
         version: 1.65.2
@@ -431,9 +428,6 @@ importers:
       '@fairgarden/design':
         specifier: workspace:*
         version: link:../../packages/design
-      '@material-symbols/font-600':
-        specifier: ^0.50.0
-        version: 0.50.0
       '@playwright/test':
         specifier: ^1.65.2
         version: 1.65.2
@@ -2603,9 +2597,6 @@ packages:
 
   '@maplibre/vt-pbf@4.3.3':
     resolution: {integrity: sha512-dEe5XUd64RQbxNxy2OzIkJnwNDWjVmSXjCd0A7zLirm7QJ/WWbmtDFIkfsiM4yt1cplqzG6oSivRYeWx1SM1yg==}
-
-  '@material-symbols/font-600@0.50.0':
-    resolution: {integrity: sha512-AiOTXvgiBjukLQLgChLIOlLCXcFR0gPgXDf7tCAw1LA/q6wLL3idYfl4UTZwmEBX/fmBgffatC2ZP9OUFVhGkA==}
 
   '@material-symbols/svg-400@0.50.0':
     resolution: {integrity: sha512-P0ELoXdhLrTo9jK789a334ejHxuwQwdfseR9V6vo3ogDBh5KTHw/GLLI/f5lngMZ/fyn2zQux6jGOEgnkV39Jw==}
@@ -8010,8 +8001,6 @@ snapshots:
       '@mapbox/point-geometry': 1.1.0
       '@types/geojson': 7946.0.16
       pbf: 5.2.1
-
-  '@material-symbols/font-600@0.50.0': {}
 
   '@material-symbols/svg-400@0.50.0': {}
 
