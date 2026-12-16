@@ -2,6 +2,12 @@
 
 ## 26.12.01-alpha.1
 
+- `@fairgarden/design` 0.1.0-alpha.6 → 0.1.0-alpha.7 ([release notes](https://github.com/fairgarden/design/releases/tag/v0.1.0-alpha.7))
+- `@fairgarden/id` 0.1.0-alpha.1 → 0.1.0-alpha.2 ([release notes](https://github.com/fairgarden/id/releases/tag/v0.1.0-alpha.2))
+- `@fairgarden/members` 0.1.0-alpha.1 → 0.1.0-alpha.2 ([release notes](https://github.com/fairgarden/members/releases/tag/v0.1.0-alpha.2))
+- `@fairgarden/distribution` 0.1.0-alpha.9 → 0.1.0-alpha.10 ([release notes](https://github.com/fairgarden/distribution/releases/tag/v0.1.0-alpha.10))
+- `@fairgarden/policy` 0.1.0-alpha.1 → 0.1.0-alpha.2 ([release notes](https://github.com/fairgarden/policy/releases/tag/v0.1.0-alpha.2))
+
 ## 26.12.01-alpha.0
 
 - `@fairgarden/design` 0.1.0-alpha.3 → 0.1.0-alpha.4 ([release notes](https://github.com/fairgarden/design/releases/tag/v0.1.0-alpha.4))
