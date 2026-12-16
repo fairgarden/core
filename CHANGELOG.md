@@ -5,6 +5,8 @@
 - `@fairgarden/design` 0.1.0-alpha.6 → 0.1.0-alpha.7 ([release notes](https://github.com/fairgarden/design/releases/tag/v0.1.0-alpha.7))
 - `@fairgarden/id` ahead of its next release: Use design's DocumentHead and viewport ([fairgarden/id#23](https://github.com/fairgarden/id/pull/23))
 - `@fairgarden/members` ahead of its next release: Use design's DocumentHead and viewport ([fairgarden/members#22](https://github.com/fairgarden/members/pull/22))
+- `@fairgarden/distribution` ahead of its next release: Read a policy's layers without entering installed packages ([fairgarden/distribution#24](https://github.com/fairgarden/distribution/pull/24))
+- `@fairgarden/policy` ahead of its next release: Read a layer without entering installed packages ([fairgarden/policy#11](https://github.com/fairgarden/policy/pull/11))
 
 ## 26.12.01-alpha.0
 
