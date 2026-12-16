@@ -10,10 +10,10 @@ Version **26.12.01-alpha.1**
 
 | Module | Version | Pinned at | Path |
 | --- | --- | --- | --- |
-| [`@fairgarden/id`](https://github.com/fairgarden/id) | 0.1.0-alpha.2 | [12a4b8c](https://github.com/fairgarden/id/commit/12a4b8c91107c035244468beaacbef9454dd0a2a) — unreleased, after v0.1.0-alpha.1 | `apps/id` |
-| [`@fairgarden/members`](https://github.com/fairgarden/members) | 0.1.0-alpha.2 | [04296d4](https://github.com/fairgarden/members/commit/04296d45c3ef1b772d4cb05f77cb03947bdbadb0) — unreleased, after v0.1.0-alpha.1 | `apps/members` |
+| [`@fairgarden/id`](https://github.com/fairgarden/id) | 0.1.0-alpha.2 | [3b17c3a](https://github.com/fairgarden/id/commit/3b17c3a4032767f7fdc66005dd0c6a18ed863233) — unreleased, after v0.1.0-alpha.1 | `apps/id` |
+| [`@fairgarden/members`](https://github.com/fairgarden/members) | 0.1.0-alpha.2 | [81ee285](https://github.com/fairgarden/members/commit/81ee2856bd4d8271dad268f8f828f13ad94b3c59) — unreleased, after v0.1.0-alpha.1 | `apps/members` |
 | [`@fairgarden/certification`](https://github.com/fairgarden/certification)<br>Browser tests across a distribution's modules, as a monolith or each on its own, and the checks an app passes to be certified for FairGarden | 0.1.0-alpha.1 | [v0.1.0-alpha.1](https://github.com/fairgarden/certification/tree/v0.1.0-alpha.1) | `packages/certification` |
-| [`@fairgarden/design`](https://github.com/fairgarden/design)<br>FairGarden Design System | 0.1.0-alpha.7 | [af47599](https://github.com/fairgarden/design/commit/af4759955a1abd59d12c02db8acb96212c588604) — unreleased, after v0.1.0-alpha.6 | `packages/design` |
+| [`@fairgarden/design`](https://github.com/fairgarden/design)<br>FairGarden Design System | 0.1.0-alpha.7 | [v0.1.0-alpha.7](https://github.com/fairgarden/design/tree/v0.1.0-alpha.7) | `packages/design` |
 | [`@fairgarden/distribution`](https://github.com/fairgarden/distribution)<br>Compose versioned modules into a distribution, and extend one distribution from another | 0.1.0-alpha.9 | [v0.1.0-alpha.9](https://github.com/fairgarden/distribution/tree/v0.1.0-alpha.9) | `packages/distribution` |
 | [`@fairgarden/indicators`](https://github.com/fairgarden/indicators)<br>Put locale, preferences and flags into the path, so every variant of a Next.js page is a static cache key | 0.1.0-alpha.3 | [v0.1.0-alpha.3](https://github.com/fairgarden/indicators/tree/v0.1.0-alpha.3) | `packages/indicators` |
 | [`@fairgarden/localization`](https://github.com/fairgarden/localization)<br>Fluent translations for React: compiled at build time, typed from the source locale, formatted on the server | 0.1.0-alpha.2 | [v0.1.0-alpha.2](https://github.com/fairgarden/localization/tree/v0.1.0-alpha.2) | `packages/localization` |

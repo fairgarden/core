@@ -2,6 +2,10 @@
 
 ## 26.12.01-alpha.1
 
+- `@fairgarden/design` 0.1.0-alpha.6 → 0.1.0-alpha.7 ([release notes](https://github.com/fairgarden/design/releases/tag/v0.1.0-alpha.7))
+- `@fairgarden/id` ahead of its next release: Use design's DocumentHead and viewport ([fairgarden/id#23](https://github.com/fairgarden/id/pull/23))
+- `@fairgarden/members` ahead of its next release: Use design's DocumentHead and viewport ([fairgarden/members#22](https://github.com/fairgarden/members/pull/22))
+
 ## 26.12.01-alpha.0
 
 - `@fairgarden/design` 0.1.0-alpha.3 → 0.1.0-alpha.4 ([release notes](https://github.com/fairgarden/design/releases/tag/v0.1.0-alpha.4))
