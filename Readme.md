@@ -10,8 +10,8 @@ Version **26.12.01-alpha.1**
 
 | Module | Version | Pinned at | Path |
 | --- | --- | --- | --- |
-| [`@fairgarden/id`](https://github.com/fairgarden/id) | 0.1.0-alpha.2 | [3b17c3a](https://github.com/fairgarden/id/commit/3b17c3a4032767f7fdc66005dd0c6a18ed863233) — unreleased, after v0.1.0-alpha.1 | `apps/id` |
-| [`@fairgarden/members`](https://github.com/fairgarden/members) | 0.1.0-alpha.2 | [81ee285](https://github.com/fairgarden/members/commit/81ee2856bd4d8271dad268f8f828f13ad94b3c59) — unreleased, after v0.1.0-alpha.1 | `apps/members` |
+| [`@fairgarden/id`](https://github.com/fairgarden/id) | 0.1.0-alpha.2 | [8da7c31](https://github.com/fairgarden/id/commit/8da7c318cb206748c35bb2e181a8efdf369a4617) — unreleased, after v0.1.0-alpha.1 | `apps/id` |
+| [`@fairgarden/members`](https://github.com/fairgarden/members) | 0.1.0-alpha.2 | [9bd0d86](https://github.com/fairgarden/members/commit/9bd0d8604221e27786f51f44c54052ef6f74a26d) — unreleased, after v0.1.0-alpha.1 | `apps/members` |
 | [`@fairgarden/certification`](https://github.com/fairgarden/certification)<br>Browser tests across a distribution's modules, as a monolith or each on its own, and the checks an app passes to be certified for FairGarden | 0.1.0-alpha.1 | [v0.1.0-alpha.1](https://github.com/fairgarden/certification/tree/v0.1.0-alpha.1) | `packages/certification` |
 | [`@fairgarden/design`](https://github.com/fairgarden/design)<br>FairGarden Design System | 0.1.0-alpha.7 | [v0.1.0-alpha.7](https://github.com/fairgarden/design/tree/v0.1.0-alpha.7) | `packages/design` |
 | [`@fairgarden/distribution`](https://github.com/fairgarden/distribution)<br>Compose versioned modules into a distribution, and extend one distribution from another | 0.1.0-alpha.9 | [v0.1.0-alpha.9](https://github.com/fairgarden/distribution/tree/v0.1.0-alpha.9) | `packages/distribution` |
