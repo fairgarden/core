@@ -32,4 +32,5 @@ overrides:
   "@fairgarden/members": "workspace:*"
   "@fairgarden/monolith": "workspace:*"
   "@fairgarden/policy": "workspace:*"
+  "@fairgarden/procedure": "workspace:*"
 # fg:overrides:end

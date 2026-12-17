@@ -8,5 +8,6 @@ export default withMonolith(
   {
     id: '@fairgarden/id',
     members: '@fairgarden/members',
+    procedure: '@fairgarden/procedure',
   }
 )

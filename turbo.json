@@ -148,6 +148,30 @@
         "FG_MEMBERS_ID_URL"
       ]
     },
+    "@fairgarden/procedure#build": {
+      "dependsOn": [
+        "^build"
+      ],
+      "inputs": [
+        "$TURBO_DEFAULT$",
+        "$TURBO_ROOT$/brand/**"
+      ],
+      "outputs": [
+        ".next/**",
+        "!.next/cache/**",
+        "dist/**",
+        ".opa/**",
+        "public/brand/**"
+      ],
+      "env": [
+        "FG_BRAND_DIR",
+        "FG_ID_NAME",
+        "FG_PROCEDURE_ID_URL"
+      ],
+      "passThroughEnv": [
+        "OPA"
+      ]
+    },
     "@fairgarden/core-monolith#build": {
       "dependsOn": [
         "^build:libs",
@@ -162,6 +186,7 @@
         "!.next/cache/**",
         "dist/**",
         ".policy/**",
+        ".opa/**",
         "app/**",
         "pages/**",
         "public/brand/**"
@@ -169,7 +194,11 @@
       "env": [
         "FG_BRAND_DIR",
         "FG_ID_NAME",
-        "FG_MEMBERS_ID_URL"
+        "FG_MEMBERS_ID_URL",
+        "FG_PROCEDURE_ID_URL"
+      ],
+      "passThroughEnv": [
+        "OPA"
       ]
     },
     "@fairgarden/id#dev": {
@@ -202,6 +231,11 @@
       ]
     },
     "@fairgarden/members#build:libs": {
+      "dependsOn": [
+        "^build:libs"
+      ]
+    },
+    "@fairgarden/procedure#build:libs": {
       "dependsOn": [
         "^build:libs"
       ]

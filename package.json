@@ -12,7 +12,7 @@
   "scripts": {
     "build": "pnpm dist env check --build --cwd apps/monolith && turbo run build --filter=./apps/monolith && pnpm --filter=./apps/monolith run --if-present migrate",
     "dev": "turbo run dev --filter=./apps/monolith",
-    "modular:build": "pnpm dist env check --build --cwd apps/id && pnpm dist env check --build --cwd apps/members && turbo run build --filter='./apps/*' --filter='!./apps/monolith' && pnpm --filter='./apps/*' --filter='!./apps/monolith' run --if-present migrate",
+    "modular:build": "pnpm dist env check --build --cwd apps/id && pnpm dist env check --build --cwd apps/members && pnpm dist env check --build --cwd apps/procedure && turbo run build --filter='./apps/*' --filter='!./apps/monolith' && pnpm --filter='./apps/*' --filter='!./apps/monolith' run --if-present migrate",
     "modular:dev": "turbo run dev --filter='./apps/*' --filter='!./apps/monolith'",
     "docs:build": "turbo run build --filter='./apps/*/docs' --filter='./packages/*/docs'",
     "docs:dev": "turbo run dev --filter='./apps/*/docs' --filter='./packages/*/docs'",
