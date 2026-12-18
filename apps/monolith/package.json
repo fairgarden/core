@@ -19,6 +19,7 @@
     "@fairgarden/localization": "^0.1.0-alpha.0",
     "@fairgarden/members": "0.1.0-alpha.0",
     "@fairgarden/monolith": "workspace:0.1.0-alpha.0",
+    "@fairgarden/procedure": "0.1.0-alpha.0",
     "classnames": "^2.5.1",
     "next": "16.5.0",
     "oidc-provider": "^9.16.0",

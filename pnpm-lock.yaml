@@ -172,6 +172,7 @@ overrides:
   '@fairgarden/members': workspace:*
   '@fairgarden/monolith': workspace:*
   '@fairgarden/policy': workspace:*
+  '@fairgarden/procedure': workspace:*
 
 importers:
 
@@ -550,6 +551,9 @@ importers:
       '@fairgarden/monolith':
         specifier: workspace:*
         version: link:../../packages/monolith
+      '@fairgarden/procedure':
+        specifier: workspace:*
+        version: link:../procedure
       classnames:
         specifier: ^2.5.1
         version: 2.5.1
@@ -590,6 +594,176 @@ importers:
       eslint-config-next:
         specifier: ^16.5.0
         version: 16.5.0(@typescript-eslint/parser@8.70.1(eslint@10.16.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3))(eslint@10.16.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)
+      typescript:
+        specifier: ^6.0.3
+        version: 6.0.3
+
+  apps/procedure:
+    dependencies:
+      '@electric-sql/pglite':
+        specifier: ^0.6.1
+        version: 0.6.1
+      '@electric-sql/pglite-socket':
+        specifier: ^0.3.1
+        version: 0.3.1(@electric-sql/pglite-age@0.1.1(@electric-sql/pglite@0.6.1))(@electric-sql/pglite-pg_hashids@0.1.1(@electric-sql/pglite@0.6.1))(@electric-sql/pglite-pg_ivm@0.1.1(@electric-sql/pglite@0.6.1))(@electric-sql/pglite-pg_textsearch@0.1.1(@electric-sql/pglite@0.6.1))(@electric-sql/pglite-pg_uuidv7@0.1.1(@electric-sql/pglite@0.6.1))(@electric-sql/pglite-pgtap@0.1.1(@electric-sql/pglite@0.6.1))(@electric-sql/pglite-pgvector@0.1.1(@electric-sql/pglite@0.6.1))(@electric-sql/pglite@0.6.1)
+      '@fairgarden/distribution':
+        specifier: workspace:*
+        version: link:../../packages/distribution
+      '@fairgarden/indicators':
+        specifier: workspace:*
+        version: link:../../packages/indicators
+      '@fairgarden/localization':
+        specifier: workspace:*
+        version: link:../../packages/localization
+      '@fairgarden/monolith':
+        specifier: workspace:*
+        version: link:../../packages/monolith
+      '@fairgarden/policy':
+        specifier: workspace:*
+        version: link:../../packages/policy
+      '@open-policy-agent/opa-wasm':
+        specifier: ^1.10.0
+        version: 1.10.0
+      '@vercel/blob':
+        specifier: ^2.9.0
+        version: 2.9.0
+      classnames:
+        specifier: ^2.5.1
+        version: 2.5.1
+      drizzle-orm:
+        specifier: ^0.45.4
+        version: 0.45.4(@electric-sql/pglite@0.6.1)(@types/pg@8.23.1)(pg@8.23.1)
+      files-sdk:
+        specifier: ^3.2.0
+        version: 3.2.1(@vercel/blob@2.9.0)(hono@4.13.24)(koa@3.3.0)(next@16.5.0(@babel/core@7.29.7(supports-color@10.2.2))(@playwright/test@1.65.2)(@types/node@26.6.11)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@10.2.2)(zod@4.6.7)
+      jose:
+        specifier: ^6.3.0
+        version: 6.3.0
+      next:
+        specifier: ^16.5.0
+        version: 16.5.0(@babel/core@7.29.7(supports-color@10.2.2))(@playwright/test@1.65.2)(@types/node@26.6.11)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      openid-client:
+        specifier: ^6.9.1
+        version: 6.9.1
+      pg:
+        specifier: ^8.23.1
+        version: 8.23.1
+      react:
+        specifier: ^19.3.1
+        version: 19.3.1
+      react-dom:
+        specifier: ^19.3.1
+        version: 19.3.1(react@19.3.1)
+      zod:
+        specifier: ^4.6.7
+        version: 4.6.7
+    devDependencies:
+      '@fairgarden/design':
+        specifier: workspace:*
+        version: link:../../packages/design
+      '@playwright/test':
+        specifier: ^1.65.2
+        version: 1.65.2
+      '@react-aria/optimize-locales-plugin':
+        specifier: ^2.1.1
+        version: 2.1.1
+      '@types/node':
+        specifier: ^26.6.11
+        version: 26.6.11
+      '@types/oidc-provider':
+        specifier: ^9.16.0
+        version: 9.16.0
+      '@types/pg':
+        specifier: ^8.23.1
+        version: 8.23.1
+      '@types/react':
+        specifier: ^19.3.3
+        version: 19.3.3
+      '@types/react-dom':
+        specifier: ^19.3.0
+        version: 19.3.0(@types/react@19.3.3)
+      drizzle-kit:
+        specifier: ^0.31.11
+        version: 0.31.11
+      eslint:
+        specifier: ^10.16.0
+        version: 10.16.0(jiti@2.7.0)(supports-color@10.2.2)
+      eslint-config-next:
+        specifier: ^16.5.0
+        version: 16.5.0(@typescript-eslint/parser@8.74.0(eslint@10.16.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3))(eslint@10.16.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)
+      eslint-config-prettier:
+        specifier: ^10.1.9
+        version: 10.1.9(eslint@10.16.0(jiti@2.7.0)(supports-color@10.2.2))
+      oidc-provider:
+        specifier: ^9.16.0
+        version: 9.16.0(supports-color@10.2.2)
+      react-aria-components:
+        specifier: ^1.23.0
+        version: 1.23.0(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      typescript:
+        specifier: ^6.0.3
+        version: 6.0.3
+      vitest:
+        specifier: ^5.1.2
+        version: 5.1.2(@types/node@26.6.11)(vite@8.3.0(@types/node@26.6.11)(jiti@2.7.0))
+
+  apps/procedure/docs:
+    dependencies:
+      '@base-ui/react':
+        specifier: ^1.9.0
+        version: 1.9.0(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@fairgarden/design':
+        specifier: workspace:*
+        version: link:../../../packages/design
+      '@fairgarden/docs':
+        specifier: ^0.14.0-canary.1
+        version: 0.14.0-canary.1(@types/react@19.3.3)(next@16.5.0(@babel/core@7.29.7(supports-color@10.2.2))(@playwright/test@1.65.2)(@types/node@26.6.11)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(prettier@3.10.2)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@10.2.2)(typescript@6.0.3)
+      next:
+        specifier: ^16.5.0
+        version: 16.5.0(@babel/core@7.29.7(supports-color@10.2.2))(@playwright/test@1.65.2)(@types/node@26.6.11)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      react:
+        specifier: ^19.3.1
+        version: 19.3.1
+      react-dom:
+        specifier: ^19.3.1
+        version: 19.3.1(react@19.3.1)
+    devDependencies:
+      '@mdx-js/loader':
+        specifier: ^3.1.1
+        version: 3.1.1(supports-color@10.2.2)
+      '@mdx-js/react':
+        specifier: ^3.1.1
+        version: 3.1.1(@types/react@19.3.3)(react@19.3.1)
+      '@next/mdx':
+        specifier: ^16.5.0
+        version: 16.5.0(@mdx-js/loader@3.1.1(supports-color@10.2.2))(@mdx-js/react@3.1.1(@types/react@19.3.3)(react@19.3.1))
+      '@types/mdx':
+        specifier: ^2.0.14
+        version: 2.0.14
+      '@types/node':
+        specifier: ^26.6.11
+        version: 26.6.11
+      '@types/react':
+        specifier: ^19.3.3
+        version: 19.3.3
+      '@types/react-dom':
+        specifier: ^19.3.0
+        version: 19.3.0(@types/react@19.3.3)
+      eslint:
+        specifier: ^10.16.0
+        version: 10.16.0(jiti@2.7.0)(supports-color@10.2.2)
+      eslint-config-next:
+        specifier: ^16.5.0
+        version: 16.5.0(@typescript-eslint/parser@8.74.0(eslint@10.16.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3))(eslint@10.16.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)
+      prettier:
+        specifier: ^3.10.2
+        version: 3.10.2
+      rehype-slug:
+        specifier: ^6.0.0
+        version: 6.0.0
+      remark-gfm:
+        specifier: ^4.0.1
+        version: 4.0.1(supports-color@10.2.2)
       typescript:
         specifier: ^6.0.3
         version: 6.0.3

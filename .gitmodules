@@ -25,3 +25,6 @@
 [submodule "packages/certification"]
 	path = packages/certification
 	url = https://github.com/fairgarden/certification.git
+[submodule "apps/procedure"]
+	path = apps/procedure
+	url = https://github.com/fairgarden/procedure.git

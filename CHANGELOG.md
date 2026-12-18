@@ -2,6 +2,8 @@
 
 ## 26.12.01-alpha.2
 
+- `@fairgarden/procedure` 0.1.0-alpha.1 added, from [fairgarden/procedure](https://github.com/fairgarden/procedure)
+
 ## 26.12.01-alpha.1
 
 - `@fairgarden/design` 0.1.0-alpha.6 → 0.1.0-alpha.7 ([release notes](https://github.com/fairgarden/design/releases/tag/v0.1.0-alpha.7))

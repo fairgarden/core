@@ -12,6 +12,7 @@ Version **26.12.01-alpha.2**
 | --- | --- | --- | --- |
 | [`@fairgarden/id`](https://github.com/fairgarden/id) | 0.1.0-alpha.2 | [v0.1.0-alpha.2](https://github.com/fairgarden/id/tree/v0.1.0-alpha.2) | `apps/id` |
 | [`@fairgarden/members`](https://github.com/fairgarden/members) | 0.1.0-alpha.2 | [v0.1.0-alpha.2](https://github.com/fairgarden/members/tree/v0.1.0-alpha.2) | `apps/members` |
+| [`@fairgarden/procedure`](https://github.com/fairgarden/procedure)<br>An organization's bylaws, and its policies and procedures: drafted as what people do, decided by rules anyone can read, run as Open Policy Agent policy | 0.1.0-alpha.1 | [v0.1.0-alpha.1](https://github.com/fairgarden/procedure/tree/v0.1.0-alpha.1) | `apps/procedure` |
 | [`@fairgarden/certification`](https://github.com/fairgarden/certification)<br>Browser tests across a distribution's modules, as a monolith or each on its own, and the checks an app passes to be certified for FairGarden | 0.1.0-alpha.1 | [v0.1.0-alpha.1](https://github.com/fairgarden/certification/tree/v0.1.0-alpha.1) | `packages/certification` |
 | [`@fairgarden/design`](https://github.com/fairgarden/design)<br>FairGarden Design System | 0.1.0-alpha.7 | [v0.1.0-alpha.7](https://github.com/fairgarden/design/tree/v0.1.0-alpha.7) | `packages/design` |
 | [`@fairgarden/distribution`](https://github.com/fairgarden/distribution)<br>Compose versioned modules into a distribution, and extend one distribution from another | 0.1.0-alpha.10 | [v0.1.0-alpha.10](https://github.com/fairgarden/distribution/tree/v0.1.0-alpha.10) | `packages/distribution` |
@@ -43,7 +44,8 @@ pnpm install
 ### Running and Building
 
 Every app is served from one Next.js app, the monolith in `apps/monolith`, at
-<http://localhost:3000>: id at `/id`, members at `/members`.
+<http://localhost:3000>: id at `/id`, members at `/members`, procedure at
+`/procedure`.
 
 ```bash
 pnpm dev     # the monolith in dev mode
@@ -51,7 +53,8 @@ pnpm build   # the monolith, as it is deployed
 ```
 
 Or each app on its own, as a deployment without the monolith runs them: id at
-<http://localhost:3010> and members at <http://localhost:3020>.
+<http://localhost:3010>, members at <http://localhost:3020> and procedure at
+<http://localhost:3040>.
 
 ```bash
 pnpm modular:dev

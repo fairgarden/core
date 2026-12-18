@@ -17,6 +17,7 @@ each app is on.
 | `logo.svg` | `purple9`, `#8e4ec6` | the site, and any app without one of its own |
 | `id/logo.svg` | `red9`, `#e5484d` | id, on `rose` |
 | `members/logo.svg` | `purple9`, `#8e4ec6` | members, on `heather` |
+| `procedure/logo.svg` | `gray9`, `#8d8d8d` | procedure, on `white` with `gray` |
 
 A folder is a service's client ID. `logo-dark.svg` beside one would replace it
 on dark pages. See id's docs, "Name and logos".

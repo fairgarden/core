@@ -57,5 +57,8 @@ CLAUDE.md
 # embedded development databases, when not the apps' own
 /.data
 
+# procedure's build: the opa CLI, for it to compile policies with
+/.opa
+
 # withBrand: the logos this was built with
 /public/brand
