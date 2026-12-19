@@ -2,6 +2,7 @@
 
 ## 26.12.01-alpha.2
 
+- The distribution's policy is linted: `fg-dist policy lint` checks it in opa's strict mode, with Regal and with markdownlint, as `.regal/config.yaml` and `.markdownlint.jsonc` set them, with the modules' Regal rules in `.regal/rules/` ([#24](https://github.com/fairgarden/core/pull/24))
 - `@fairgarden/procedure` 0.1.0-alpha.1 added, from [fairgarden/procedure](https://github.com/fairgarden/procedure)
 
 ## 26.12.01-alpha.1
