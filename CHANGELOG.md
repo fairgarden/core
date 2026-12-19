@@ -7,6 +7,8 @@
 - `@fairgarden/policy` 0.1.0-alpha.2 → 0.1.0-alpha.3 ([release notes](https://github.com/fairgarden/policy/releases/tag/v0.1.0-alpha.3))
 - `@fairgarden/distribution` 0.1.0-alpha.10 → 0.1.0-alpha.11 ([release notes](https://github.com/fairgarden/distribution/releases/tag/v0.1.0-alpha.11))
 - `@fairgarden/procedure` 0.1.0-alpha.1 → 0.1.0-alpha.2 ([release notes](https://github.com/fairgarden/procedure/releases/tag/v0.1.0-alpha.2))
+- `@fairgarden/id` 0.1.0-alpha.2 → 0.1.0-alpha.3 ([release notes](https://github.com/fairgarden/id/releases/tag/v0.1.0-alpha.3))
+- `@fairgarden/members` 0.1.0-alpha.2 → 0.1.0-alpha.3 ([release notes](https://github.com/fairgarden/members/releases/tag/v0.1.0-alpha.3))
 
 ## 26.12.01-alpha.1
 
