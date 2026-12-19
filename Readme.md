@@ -10,8 +10,8 @@ Version **26.12.01-alpha.2**
 
 | Module | Version | Pinned at | Path |
 | --- | --- | --- | --- |
-| [`@fairgarden/id`](https://github.com/fairgarden/id) | 0.1.0-alpha.3 | [ea87298](https://github.com/fairgarden/id/commit/ea872988d9c262fd576ddf46843e2a47e31374e6) — unreleased, after v0.1.0-alpha.2 | `apps/id` |
-| [`@fairgarden/members`](https://github.com/fairgarden/members) | 0.1.0-alpha.3 | [ab95210](https://github.com/fairgarden/members/commit/ab95210ed4ac4db9dc82dfbb59f36ce72f1701d7) — unreleased, after v0.1.0-alpha.2 | `apps/members` |
+| [`@fairgarden/id`](https://github.com/fairgarden/id) | 0.1.0-alpha.3 | [c757cc5](https://github.com/fairgarden/id/commit/c757cc545fb4bfb6ee10801a1c64cc7929ffc0c2) — unreleased, after v0.1.0-alpha.2 | `apps/id` |
+| [`@fairgarden/members`](https://github.com/fairgarden/members) | 0.1.0-alpha.3 | [c8cbbd1](https://github.com/fairgarden/members/commit/c8cbbd15553ceeb897976b63390794e1eb508539) — unreleased, after v0.1.0-alpha.2 | `apps/members` |
 | [`@fairgarden/procedure`](https://github.com/fairgarden/procedure)<br>An organization's bylaws, and its policies and procedures: drafted as what people do, decided by rules anyone can read, run as Open Policy Agent policy | 0.1.0-alpha.2 | [4003757](https://github.com/fairgarden/procedure/commit/4003757b144ca11a8ee814b595bbf5a87f1f9367) — unreleased, after v0.1.0-alpha.1 | `apps/procedure` |
 | [`@fairgarden/certification`](https://github.com/fairgarden/certification)<br>Browser tests across a distribution's modules, as a monolith or each on its own, and the checks an app passes to be certified for FairGarden | 0.1.0-alpha.1 | [v0.1.0-alpha.1](https://github.com/fairgarden/certification/tree/v0.1.0-alpha.1) | `packages/certification` |
 | [`@fairgarden/design`](https://github.com/fairgarden/design)<br>FairGarden Design System | 0.1.0-alpha.7 | [v0.1.0-alpha.7](https://github.com/fairgarden/design/tree/v0.1.0-alpha.7) | `packages/design` |
