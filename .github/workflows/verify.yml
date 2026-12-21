@@ -49,3 +49,17 @@ jobs:
 
       - name: Check what fg-dist writes is current
         run: pnpm run dist verify
+
+  upgrade:
+    name: Upgrade (do not squash)
+    # Always fails, on an upgrade `pnpm dist upgrade` opened, and is skipped on
+    # anything else. A squash would lose which releases this repository has, and
+    # the next upgrade would conflict with this one. Make it a required status
+    # check on main, and nothing but `pnpm dist upgrade --merge` merges one.
+    if: startsWith(github.head_ref, 'upgrade/')
+    runs-on: ubuntu-latest
+    steps:
+      - name: Say how it is merged
+        run: |
+          echo "::error title=Do not squash this::Once the other checks pass, merge it with: pnpm dist upgrade --merge"
+          exit 1

@@ -5,6 +5,7 @@
 - `@fairgarden/policy` 0.1.0-alpha.3 → 0.1.0-alpha.4 ([release notes](https://github.com/fairgarden/policy/releases/tag/v0.1.0-alpha.4))
 - `@fairgarden/procedure` 0.1.0-alpha.2 → 0.1.0-alpha.3 ([release notes](https://github.com/fairgarden/procedure/releases/tag/v0.1.0-alpha.3))
 - A new workflow lints and tests `policies/`, and checks the documents kept there. A fork runs that and *Verify*, and no longer certification, the changelog check or publishing ([#26](https://github.com/fairgarden/core/pull/26))
+- In a fork, a pull request that upgrades it to a new release fails a check of its own, *Upgrade (do not squash)*: required in the fork's ruleset, it keeps anybody from squashing one ([#27](https://github.com/fairgarden/core/pull/27))
 
 ## 26.12.01-alpha.2
 
