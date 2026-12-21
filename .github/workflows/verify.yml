@@ -6,6 +6,9 @@ name: Verify
 # that moves without it. This fails when one no longer says what is true, and
 # names the command that brings it back. Make this job a required status check
 # on main, or it only advises.
+#
+# In a fork as well: a module bumped by hand there, or an app or a package
+# added, leaves the same files behind.
 
 on:
   pull_request:
