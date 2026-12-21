@@ -1,5 +1,7 @@
 # Changelog
 
+## 26.12.01-alpha.4
+
 ## 26.12.01-alpha.3
 
 - `@fairgarden/policy` 0.1.0-alpha.3 → 0.1.0-alpha.4 ([release notes](https://github.com/fairgarden/policy/releases/tag/v0.1.0-alpha.4))
