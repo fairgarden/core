@@ -2,6 +2,10 @@
 
 ## 26.12.01-alpha.3
 
+- `@fairgarden/policy` 0.1.0-alpha.3 → 0.1.0-alpha.4 ([release notes](https://github.com/fairgarden/policy/releases/tag/v0.1.0-alpha.4))
+- `@fairgarden/procedure` 0.1.0-alpha.2 → 0.1.0-alpha.3 ([release notes](https://github.com/fairgarden/procedure/releases/tag/v0.1.0-alpha.3))
+- A new workflow lints and tests `policies/`, and checks the documents kept there. A fork runs that and *Verify*, and no longer certification, the changelog check or publishing ([#26](https://github.com/fairgarden/core/pull/26))
+
 ## 26.12.01-alpha.2
 
 - The distribution's policy is linted: `fg-dist policy lint` checks it in opa's strict mode, with Regal and with markdownlint, as `.regal/config.yaml` and `.markdownlint.jsonc` set them, with the modules' Regal rules in `.regal/rules/` ([#24](https://github.com/fairgarden/core/pull/24))
