@@ -1,5 +1,7 @@
 # Changelog
 
+## 26.12.01-alpha.6
+
 ## 26.12.01-alpha.5
 
 - In a fork, *Upgrade (do not squash)* waits on an upgrade until `pnpm dist upgrade --merge` merges it, where it failed and left a red check on main. It goes by the commits a pull request brings of this repository's, not by its branch's name ([#30](https://github.com/fairgarden/core/pull/30))
