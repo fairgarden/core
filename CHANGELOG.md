@@ -1,5 +1,7 @@
 # Changelog
 
+## 26.12.01-alpha.5
+
 ## 26.12.01-alpha.4
 
 - The services decide by the policy minified, which is smaller to load. Each shows anyone the part of it that it goes by, at its own `/policy`, wherever that is kept, and no longer the whole of it: id's as a privacy policy, members' as the terms of membership ([#28](https://github.com/fairgarden/core/pull/28))
