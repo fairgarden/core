@@ -2,6 +2,8 @@
 
 ## 26.12.01-alpha.4
 
+- The services decide by the policy minified, which is smaller to load. Each shows anyone the part of it that it goes by, at its own `/policy`, where that is kept in a public repository, and no longer the whole of it ([#28](https://github.com/fairgarden/core/pull/28))
+
 ## 26.12.01-alpha.3
 
 - `@fairgarden/policy` 0.1.0-alpha.3 → 0.1.0-alpha.4 ([release notes](https://github.com/fairgarden/policy/releases/tag/v0.1.0-alpha.4))
