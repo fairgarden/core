@@ -85,7 +85,6 @@
         "dist/**"
       ],
       "env": [
-        "FG_POLICY_PUBLIC",
         "FG_POLICY_SIGNING_KEY"
       ],
       "passThroughEnv": [
@@ -176,7 +175,6 @@
       "env": [
         "FG_BRAND_DIR",
         "FG_ID_NAME",
-        "FG_POLICY_PUBLIC",
         "FG_PROCEDURE_ID_URL",
         "VERCEL"
       ],
@@ -217,7 +215,6 @@
         "FG_BRAND_DIR",
         "FG_ID_NAME",
         "FG_MEMBERS_ID_URL",
-        "FG_POLICY_PUBLIC",
         "FG_PROCEDURE_ID_URL",
         "VERCEL"
       ],
