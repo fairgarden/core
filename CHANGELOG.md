@@ -2,6 +2,8 @@
 
 ## 26.12.01-alpha.7
 
+- `@fairgarden/procedure` 0.1.0-alpha.5 → 0.1.0-alpha.6 ([release notes](https://github.com/fairgarden/procedure/releases/tag/v0.1.0-alpha.6))
+
 ## 26.12.01-alpha.6
 
 - id and members go by the organization's documents in `policies/`, in place of rules of their own. A new site is opened with `FG_SETUP_KEY`; one that has accounts needs none ([#32](https://github.com/fairgarden/core/pull/32))
