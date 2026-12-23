@@ -1,5 +1,7 @@
 # Changelog
 
+## 26.12.01-alpha.7
+
 ## 26.12.01-alpha.6
 
 - id and members go by the organization's documents in `policies/`, in place of rules of their own. A new site is opened with `FG_SETUP_KEY`; one that has accounts needs none ([#32](https://github.com/fairgarden/core/pull/32))
