@@ -2,7 +2,13 @@
 
 ## 26.12.01-alpha.6
 
+- id and members go by the organization's documents in `policies/`, in place of rules of their own. A new site is opened with `FG_SETUP_KEY`; one that has accounts needs none ([#32](https://github.com/fairgarden/core/pull/32))
+- A change to id, members or procedure builds the monolith again, where the build cache could give back an old one ([#32](https://github.com/fairgarden/core/pull/32))
 - `@fairgarden/policy` 0.1.0-alpha.5 → 0.1.0-alpha.6 ([release notes](https://github.com/fairgarden/policy/releases/tag/v0.1.0-alpha.6))
+- `@fairgarden/procedure` 0.1.0-alpha.4 → 0.1.0-alpha.5 ([release notes](https://github.com/fairgarden/procedure/releases/tag/v0.1.0-alpha.5))
+- `@fairgarden/id` 0.1.0-alpha.4 → 0.1.0-alpha.5 ([release notes](https://github.com/fairgarden/id/releases/tag/v0.1.0-alpha.5))
+- `@fairgarden/members` 0.1.0-alpha.4 → 0.1.0-alpha.5 ([release notes](https://github.com/fairgarden/members/releases/tag/v0.1.0-alpha.5))
+- `@fairgarden/certification` 0.1.0-alpha.2 → 0.1.0-alpha.3 ([release notes](https://github.com/fairgarden/certification/releases/tag/v0.1.0-alpha.3))
 
 ## 26.12.01-alpha.5
 
