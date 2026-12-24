@@ -2,6 +2,9 @@
 
 ## 26.12.01-alpha.8
 
+- `@fairgarden/design` 0.1.0-alpha.7 → 0.1.0-alpha.8 ([release notes](https://github.com/fairgarden/design/releases/tag/v0.1.0-alpha.8))
+- `@fairgarden/procedure` 0.1.0-alpha.6 → 0.1.0-alpha.7 ([release notes](https://github.com/fairgarden/procedure/releases/tag/v0.1.0-alpha.7))
+
 ## 26.12.01-alpha.7
 
 - `@fairgarden/procedure` 0.1.0-alpha.5 → 0.1.0-alpha.6 ([release notes](https://github.com/fairgarden/procedure/releases/tag/v0.1.0-alpha.6))
