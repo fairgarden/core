@@ -4,6 +4,10 @@
 
 - id keeps a legal name and a preferred one, has details checked, and makes name tags. Members has a list of everybody in good standing, volunteer hours, a record of dues and a dashboard. Procedure has the questions that decide who may do what. A change or a sign-out in id reaches the others at once. Before you deploy it, tell members that they will be listed, and that a nickname typed in Members goes ([#41](https://github.com/fairgarden/core/pull/41))
 - `@fairgarden/policy` 0.1.0-alpha.6 → 0.1.0-alpha.7 ([release notes](https://github.com/fairgarden/policy/releases/tag/v0.1.0-alpha.7))
+- `@fairgarden/procedure` 0.1.0-alpha.8 → 0.1.0-alpha.9 ([release notes](https://github.com/fairgarden/procedure/releases/tag/v0.1.0-alpha.9))
+- `@fairgarden/id` 0.1.0-alpha.5 → 0.1.0-alpha.6 ([release notes](https://github.com/fairgarden/id/releases/tag/v0.1.0-alpha.6))
+- `@fairgarden/members` 0.1.0-alpha.5 → 0.1.0-alpha.6 ([release notes](https://github.com/fairgarden/members/releases/tag/v0.1.0-alpha.6))
+- `@fairgarden/certification` 0.1.0-alpha.3 → 0.1.0-alpha.4 ([release notes](https://github.com/fairgarden/certification/releases/tag/v0.1.0-alpha.4))
 
 ## 26.12.01-alpha.8
 
