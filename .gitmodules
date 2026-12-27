@@ -28,3 +28,6 @@
 [submodule "apps/procedure"]
 	path = apps/procedure
 	url = https://github.com/fairgarden/procedure.git
+[submodule "apps/delivery"]
+	path = apps/delivery
+	url = https://github.com/fairgarden/delivery.git

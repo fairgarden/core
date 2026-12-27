@@ -1,6 +1,9 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "framework": "nextjs",
+  "schedules": {
+    "deliveries-due": { "schedule": "*/15 * * * *", "path": "/delivery/api/webhooks/due" }
+  },
   "installCommand": "cd ../.. && pnpm install --frozen-lockfile",
   "buildCommand": "cd ../.. && pnpm run build"
 }

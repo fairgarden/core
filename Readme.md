@@ -10,6 +10,7 @@ Version **26.12.01-alpha.9**
 
 | Module | Version | Pinned at | Path |
 | --- | --- | --- | --- |
+| [`@fairgarden/delivery`](https://github.com/fairgarden/delivery)<br>Sends what an organization's services have for its members: by email, by post or in person | 0.1.0-alpha.0 | [0b9a371](https://github.com/fairgarden/delivery/commit/0b9a3712cb60fa8bb1891b1c154dcb71a2ee4598) — untagged | `apps/delivery` |
 | [`@fairgarden/id`](https://github.com/fairgarden/id) | 0.1.0-alpha.5 | [v0.1.0-alpha.5](https://github.com/fairgarden/id/tree/v0.1.0-alpha.5) | `apps/id` |
 | [`@fairgarden/members`](https://github.com/fairgarden/members) | 0.1.0-alpha.5 | [v0.1.0-alpha.5](https://github.com/fairgarden/members/tree/v0.1.0-alpha.5) | `apps/members` |
 | [`@fairgarden/procedure`](https://github.com/fairgarden/procedure)<br>An organization's bylaws, and its policies and procedures: drafted as what people do, decided by rules anyone can read, run as Open Policy Agent policy | 0.1.0-alpha.8 | [v0.1.0-alpha.8](https://github.com/fairgarden/procedure/tree/v0.1.0-alpha.8) | `apps/procedure` |
@@ -20,6 +21,9 @@ Version **26.12.01-alpha.9**
 | [`@fairgarden/localization`](https://github.com/fairgarden/localization)<br>Fluent translations for React: compiled at build time, typed from the source locale, formatted on the server | 0.1.0-alpha.2 | [v0.1.0-alpha.2](https://github.com/fairgarden/localization/tree/v0.1.0-alpha.2) | `packages/localization` |
 | [`@fairgarden/monolith`](https://github.com/fairgarden/monolith)<br>Compose several Next.js apps into a single deployable monolith | 0.1.0-alpha.1 | [v0.1.0-alpha.1](https://github.com/fairgarden/monolith/tree/v0.1.0-alpha.1) | `packages/monolith` |
 | [`@fairgarden/policy`](https://github.com/fairgarden/policy)<br>An organization's policy as Open Policy Agent bundles: built in layers from the repository, run in process, disclosed to members, every decision recorded | 0.1.0-alpha.6 | [v0.1.0-alpha.6](https://github.com/fairgarden/policy/tree/v0.1.0-alpha.6) | `packages/policy` |
+
+A module pinned at a commit rather than a tag is being shipped ahead of
+its last release, so its stated version is not what is deployed.
 
 <!-- /fg:modules -->
 
@@ -45,7 +49,7 @@ pnpm install
 
 Every app is served from one Next.js app, the monolith in `apps/monolith`, at
 <http://localhost:3000>: id at `/id`, members at `/members`, procedure at
-`/procedure`.
+`/procedure`, delivery at `/delivery`.
 
 ```bash
 pnpm dev     # the monolith in dev mode
@@ -53,8 +57,8 @@ pnpm build   # the monolith, as it is deployed
 ```
 
 Or each app on its own, as a deployment without the monolith runs them: id at
-<http://localhost:3010>, members at <http://localhost:3020> and procedure at
-<http://localhost:3040>.
+<http://localhost:3010>, members at <http://localhost:3020>, procedure at
+<http://localhost:3040> and delivery at <http://localhost:3050>.
 
 ```bash
 pnpm modular:dev
@@ -66,7 +70,7 @@ Each app's `.env.development` points it at the others on their own ports;
 apps' embedded databases, so switching between them keeps your accounts.
 
 Neither builds the documentation sites. They have commands of their own, each
-site on its own port (3030–3038):
+site on its own port (3030–3039 and 3041):
 
 ```bash
 pnpm docs:dev

@@ -2,6 +2,8 @@
 
 ## 26.12.01-alpha.9
 
+- Delivery, at `/delivery`: apps have email, letters and Certified Mail sent to a member by their account, and never learn the address. It needs `FG_DELIVERY_SECRET` and `FG_DELIVERY_EMAIL_ADDRESS` ([#40](https://github.com/fairgarden/core/pull/40))
+
 ## 26.12.01-alpha.8
 
 - `@fairgarden/design` 0.1.0-alpha.7 → 0.1.0-alpha.8 ([release notes](https://github.com/fairgarden/design/releases/tag/v0.1.0-alpha.8))
