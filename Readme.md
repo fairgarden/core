@@ -2,7 +2,7 @@
 
 <!-- fg:version -->
 
-Version **26.12.01-alpha.9**
+Version **26.12.01-alpha.10**
 
 <!-- /fg:version -->
 
@@ -11,9 +11,9 @@ Version **26.12.01-alpha.9**
 | Module | Version | Pinned at | Path |
 | --- | --- | --- | --- |
 | [`@fairgarden/delivery`](https://github.com/fairgarden/delivery)<br>Sends what an organization's services have for its members: by email, by post or in person | 0.1.0-alpha.1 | [37a4e27](https://github.com/fairgarden/delivery/commit/37a4e272973a5024b463fd549c1678eba24007fb) — unreleased, after v0.1.0-alpha.0 | `apps/delivery` |
-| [`@fairgarden/id`](https://github.com/fairgarden/id) | 0.1.0-alpha.7 | [870ad32](https://github.com/fairgarden/id/commit/870ad32eadf108986e4ba5ccacea74f022002f35) — unreleased, after v0.1.0-alpha.6 | `apps/id` |
+| [`@fairgarden/id`](https://github.com/fairgarden/id) | 0.1.0-alpha.7 | [f3eddc1](https://github.com/fairgarden/id/commit/f3eddc15d09152845510c6d8a2bfb51f8443f9c8) — unreleased, after v0.1.0-alpha.6 | `apps/id` |
 | [`@fairgarden/members`](https://github.com/fairgarden/members) | 0.1.0-alpha.7 | [9e5f9d3](https://github.com/fairgarden/members/commit/9e5f9d36d38abd45a2fccea403fa35d766739b7a) — unreleased, after v0.1.0-alpha.6 | `apps/members` |
-| [`@fairgarden/procedure`](https://github.com/fairgarden/procedure)<br>An organization's bylaws, and its policies and procedures: drafted as what people do, decided by rules anyone can read, run as Open Policy Agent policy | 0.1.0-alpha.10 | [0817b78](https://github.com/fairgarden/procedure/commit/0817b78fb3041b692508e13e88136c384939c96f) — unreleased, after v0.1.0-alpha.9 | `apps/procedure` |
+| [`@fairgarden/procedure`](https://github.com/fairgarden/procedure)<br>An organization's bylaws, and its policies and procedures: drafted as what people do, decided by rules anyone can read, run as Open Policy Agent policy | 0.1.0-alpha.10 | [0cc5a69](https://github.com/fairgarden/procedure/commit/0cc5a69dc169bbef8de00461311421d4fc3024ab) — unreleased, after v0.1.0-alpha.9 | `apps/procedure` |
 | [`@fairgarden/certification`](https://github.com/fairgarden/certification)<br>Browser tests across a distribution's modules, as a monolith or each on its own, and the checks an app passes to be certified for FairGarden | 0.1.0-alpha.5 | [e5ed97e](https://github.com/fairgarden/certification/commit/e5ed97eaf9a06183e3d23fa01eac2109a1f86ba4) — unreleased, after v0.1.0-alpha.4 | `packages/certification` |
 | [`@fairgarden/design`](https://github.com/fairgarden/design)<br>FairGarden Design System | 0.1.0-alpha.10 | [v0.1.0-alpha.10](https://github.com/fairgarden/design/tree/v0.1.0-alpha.10) | `packages/design` |
 | [`@fairgarden/distribution`](https://github.com/fairgarden/distribution)<br>Compose versioned modules into a distribution, and extend one distribution from another | 0.1.0-alpha.15 | [v0.1.0-alpha.15](https://github.com/fairgarden/distribution/tree/v0.1.0-alpha.15) | `packages/distribution` |
