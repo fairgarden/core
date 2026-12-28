@@ -2,7 +2,7 @@
 
 ## 26.12.01-alpha.10
 
-- Delivery, at `/delivery`: apps have email, letters and Certified Mail sent to a member by their account, and never learn the address. It needs `FG_DELIVERY_SECRET` and `FG_DELIVERY_EMAIL_ADDRESS` ([#40](https://github.com/fairgarden/core/pull/40))
+- Delivery, at `/delivery`: apps have email, letters and Certified Mail sent to a member by their account, and never learn the address. It needs `FG_DELIVERY_SECRET` and `FG_DELIVERY_EMAIL_ADDRESS`. Codes to sign in with go through it too: where they went over SMTP, move `FG_ID_SMTP_URL` to `FG_DELIVERY_SMTP_URL`, or nobody can sign in by email ([#40](https://github.com/fairgarden/core/pull/40))
 
 ## 26.12.01-alpha.9
 
