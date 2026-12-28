@@ -14,6 +14,7 @@
   "dependencies": {
     "@electric-sql/pglite": "^0.6.1",
     "@electric-sql/pglite-socket": "^0.3.1",
+    "@fairgarden/delivery": "workspace:*",
     "@fairgarden/id": "workspace:*",
     "@fairgarden/indicators": "workspace:0.1.0-alpha.0",
     "@fairgarden/localization": "^0.1.0-alpha.0",

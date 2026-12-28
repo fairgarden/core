@@ -1,8 +1,8 @@
 # FairGarden Monolith
 
 Combines all the applications into a single monolithic Next.js application:
-id at `/id`, members at `/members` and procedure at `/procedure`, on <http://localhost:3000>. Run it from
-the repository root with `pnpm dev`, and build it with `pnpm build`.
+id at `/id`, members at `/members`, procedure at `/procedure` and delivery at
+`/delivery`, on <http://localhost:3000>. Run it from the repository root with `pnpm dev`, and build it with `pnpm build`.
 
 `.env.development` enrols members with id and points each at the other on
 this one origin, the way each app's own `.env.development` does on its own

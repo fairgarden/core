@@ -186,6 +186,28 @@
         "VERCEL_GIT_REPO_SLUG"
       ]
     },
+    "@fairgarden/delivery#build": {
+      "dependsOn": [
+        "^build",
+        "@fairgarden/core-policies#build"
+      ],
+      "inputs": [
+        "$TURBO_DEFAULT$",
+        "$TURBO_ROOT$/brand/**"
+      ],
+      "outputs": [
+        ".next/**",
+        "!.next/cache/**",
+        "dist/**",
+        ".policy/**",
+        "public/brand/**"
+      ],
+      "env": [
+        "FG_BRAND_DIR",
+        "FG_DELIVERY_ID_URL",
+        "FG_ID_NAME"
+      ]
+    },
     "@fairgarden/core-monolith#build": {
       "dependsOn": [
         "^build:libs",
@@ -213,6 +235,7 @@
       ],
       "env": [
         "FG_BRAND_DIR",
+        "FG_DELIVERY_ID_URL",
         "FG_ID_NAME",
         "FG_MEMBERS_ID_URL",
         "FG_PROCEDURE_ID_URL",
@@ -242,6 +265,14 @@
       "persistent": true,
       "cache": false
     },
+    "@fairgarden/delivery#dev": {
+      "dependsOn": [
+        "^build",
+        "@fairgarden/core-policies#build"
+      ],
+      "persistent": true,
+      "cache": false
+    },
     "@fairgarden/core-monolith#dev": {
       "dependsOn": [
         "^build:libs",
@@ -261,6 +292,11 @@
       ]
     },
     "@fairgarden/procedure#build:libs": {
+      "dependsOn": [
+        "^build:libs"
+      ]
+    },
+    "@fairgarden/delivery#build:libs": {
       "dependsOn": [
         "^build:libs"
       ]

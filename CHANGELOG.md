@@ -1,5 +1,15 @@
 # Changelog
 
+## 26.12.01-alpha.10
+
+- Delivery, at `/delivery`: apps have email, letters and Certified Mail sent to a member by their account, and never learn the address. It needs `FG_DELIVERY_SECRET` and `FG_DELIVERY_EMAIL_ADDRESS`. Codes to sign in with go through it too: where they went over SMTP, move `FG_ID_SMTP_URL` to `FG_DELIVERY_SMTP_URL`, or nobody can sign in by email ([#40](https://github.com/fairgarden/core/pull/40))
+- `@fairgarden/delivery` 0.1.0-alpha.1 added, from [fairgarden/delivery](https://github.com/fairgarden/delivery)
+- `@fairgarden/policy` 0.1.0-alpha.7 → 0.1.0-alpha.8 ([release notes](https://github.com/fairgarden/policy/releases/tag/v0.1.0-alpha.8))
+- `@fairgarden/procedure` 0.1.0-alpha.9 → 0.1.0-alpha.10 ([release notes](https://github.com/fairgarden/procedure/releases/tag/v0.1.0-alpha.10))
+- `@fairgarden/id` 0.1.0-alpha.6 → 0.1.0-alpha.7 ([release notes](https://github.com/fairgarden/id/releases/tag/v0.1.0-alpha.7))
+- `@fairgarden/members` 0.1.0-alpha.6 → 0.1.0-alpha.7 ([release notes](https://github.com/fairgarden/members/releases/tag/v0.1.0-alpha.7))
+- `@fairgarden/certification` 0.1.0-alpha.4 → 0.1.0-alpha.5 ([release notes](https://github.com/fairgarden/certification/releases/tag/v0.1.0-alpha.5))
+
 ## 26.12.01-alpha.9
 
 - id keeps a legal name and a preferred one, has details checked, and makes name tags. Members has a list of everybody in good standing, volunteer hours, a record of dues and a dashboard. Procedure has the questions that decide who may do what. A change or a sign-out in id reaches the others at once. Before you deploy it, tell members that they will be listed, and that a nickname typed in Members goes ([#41](https://github.com/fairgarden/core/pull/41))

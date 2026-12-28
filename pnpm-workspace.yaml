@@ -24,6 +24,7 @@ minimumReleaseAgeExclude:
 # being resolved from the registry once a submodule moves past them.
 overrides:
   "@fairgarden/certification": "workspace:*"
+  "@fairgarden/delivery": "workspace:*"
   "@fairgarden/design": "workspace:*"
   "@fairgarden/distribution": "workspace:*"
   "@fairgarden/id": "workspace:*"
