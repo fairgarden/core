@@ -10,7 +10,7 @@ Version **26.12.01-alpha.10**
 
 | Module | Version | Pinned at | Path |
 | --- | --- | --- | --- |
-| [`@fairgarden/delivery`](https://github.com/fairgarden/delivery)<br>Sends what an organization's services have for its members: by email, by post or in person | 0.1.0-alpha.1 | [a9889d4](https://github.com/fairgarden/delivery/commit/a9889d497fc9a4b4ef0a0748e01d998725b95cf1) — unreleased, after v0.1.0-alpha.0 | `apps/delivery` |
+| [`@fairgarden/delivery`](https://github.com/fairgarden/delivery)<br>Sends what an organization's services have for its members: by email, by post or in person | 0.1.0-alpha.1 | [6b414f9](https://github.com/fairgarden/delivery/commit/6b414f9af68f999ad761e6d3c8dd954967759a39) — unreleased, after v0.1.0-alpha.0 | `apps/delivery` |
 | [`@fairgarden/id`](https://github.com/fairgarden/id) | 0.1.0-alpha.7 | [c782d16](https://github.com/fairgarden/id/commit/c782d16da1039b3ef71816c669c45a1f7d8cfe34) — unreleased, after v0.1.0-alpha.6 | `apps/id` |
 | [`@fairgarden/members`](https://github.com/fairgarden/members) | 0.1.0-alpha.7 | [3c8000b](https://github.com/fairgarden/members/commit/3c8000b57a563d9cec0c26530f5db14a50d47624) — unreleased, after v0.1.0-alpha.6 | `apps/members` |
 | [`@fairgarden/procedure`](https://github.com/fairgarden/procedure)<br>An organization's bylaws, and its policies and procedures: drafted as what people do, decided by rules anyone can read, run as Open Policy Agent policy | 0.1.0-alpha.10 | [82a7edf](https://github.com/fairgarden/procedure/commit/82a7edfb562bade3db16485ed8d7649e6cb906ab) — unreleased, after v0.1.0-alpha.9 | `apps/procedure` |
