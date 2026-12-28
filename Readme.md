@@ -10,17 +10,20 @@ Version **26.12.01-alpha.9**
 
 | Module | Version | Pinned at | Path |
 | --- | --- | --- | --- |
-| [`@fairgarden/delivery`](https://github.com/fairgarden/delivery)<br>Sends what an organization's services have for its members: by email, by post or in person | 0.1.0-alpha.0 | [v0.1.0-alpha.0](https://github.com/fairgarden/delivery/tree/v0.1.0-alpha.0) | `apps/delivery` |
-| [`@fairgarden/id`](https://github.com/fairgarden/id) | 0.1.0-alpha.6 | [v0.1.0-alpha.6](https://github.com/fairgarden/id/tree/v0.1.0-alpha.6) | `apps/id` |
-| [`@fairgarden/members`](https://github.com/fairgarden/members) | 0.1.0-alpha.6 | [v0.1.0-alpha.6](https://github.com/fairgarden/members/tree/v0.1.0-alpha.6) | `apps/members` |
-| [`@fairgarden/procedure`](https://github.com/fairgarden/procedure)<br>An organization's bylaws, and its policies and procedures: drafted as what people do, decided by rules anyone can read, run as Open Policy Agent policy | 0.1.0-alpha.9 | [v0.1.0-alpha.9](https://github.com/fairgarden/procedure/tree/v0.1.0-alpha.9) | `apps/procedure` |
-| [`@fairgarden/certification`](https://github.com/fairgarden/certification)<br>Browser tests across a distribution's modules, as a monolith or each on its own, and the checks an app passes to be certified for FairGarden | 0.1.0-alpha.4 | [v0.1.0-alpha.4](https://github.com/fairgarden/certification/tree/v0.1.0-alpha.4) | `packages/certification` |
+| [`@fairgarden/delivery`](https://github.com/fairgarden/delivery)<br>Sends what an organization's services have for its members: by email, by post or in person | 0.1.0-alpha.1 | [37a4e27](https://github.com/fairgarden/delivery/commit/37a4e272973a5024b463fd549c1678eba24007fb) — unreleased, after v0.1.0-alpha.0 | `apps/delivery` |
+| [`@fairgarden/id`](https://github.com/fairgarden/id) | 0.1.0-alpha.7 | [870ad32](https://github.com/fairgarden/id/commit/870ad32eadf108986e4ba5ccacea74f022002f35) — unreleased, after v0.1.0-alpha.6 | `apps/id` |
+| [`@fairgarden/members`](https://github.com/fairgarden/members) | 0.1.0-alpha.7 | [9e5f9d3](https://github.com/fairgarden/members/commit/9e5f9d36d38abd45a2fccea403fa35d766739b7a) — unreleased, after v0.1.0-alpha.6 | `apps/members` |
+| [`@fairgarden/procedure`](https://github.com/fairgarden/procedure)<br>An organization's bylaws, and its policies and procedures: drafted as what people do, decided by rules anyone can read, run as Open Policy Agent policy | 0.1.0-alpha.10 | [0817b78](https://github.com/fairgarden/procedure/commit/0817b78fb3041b692508e13e88136c384939c96f) — unreleased, after v0.1.0-alpha.9 | `apps/procedure` |
+| [`@fairgarden/certification`](https://github.com/fairgarden/certification)<br>Browser tests across a distribution's modules, as a monolith or each on its own, and the checks an app passes to be certified for FairGarden | 0.1.0-alpha.5 | [e5ed97e](https://github.com/fairgarden/certification/commit/e5ed97eaf9a06183e3d23fa01eac2109a1f86ba4) — unreleased, after v0.1.0-alpha.4 | `packages/certification` |
 | [`@fairgarden/design`](https://github.com/fairgarden/design)<br>FairGarden Design System | 0.1.0-alpha.10 | [v0.1.0-alpha.10](https://github.com/fairgarden/design/tree/v0.1.0-alpha.10) | `packages/design` |
 | [`@fairgarden/distribution`](https://github.com/fairgarden/distribution)<br>Compose versioned modules into a distribution, and extend one distribution from another | 0.1.0-alpha.15 | [v0.1.0-alpha.15](https://github.com/fairgarden/distribution/tree/v0.1.0-alpha.15) | `packages/distribution` |
 | [`@fairgarden/indicators`](https://github.com/fairgarden/indicators)<br>Put locale, preferences and flags into the path, so every variant of a Next.js page is a static cache key | 0.1.0-alpha.3 | [v0.1.0-alpha.3](https://github.com/fairgarden/indicators/tree/v0.1.0-alpha.3) | `packages/indicators` |
 | [`@fairgarden/localization`](https://github.com/fairgarden/localization)<br>Fluent translations for React: compiled at build time, typed from the source locale, formatted on the server | 0.1.0-alpha.2 | [v0.1.0-alpha.2](https://github.com/fairgarden/localization/tree/v0.1.0-alpha.2) | `packages/localization` |
 | [`@fairgarden/monolith`](https://github.com/fairgarden/monolith)<br>Compose several Next.js apps into a single deployable monolith | 0.1.0-alpha.1 | [v0.1.0-alpha.1](https://github.com/fairgarden/monolith/tree/v0.1.0-alpha.1) | `packages/monolith` |
-| [`@fairgarden/policy`](https://github.com/fairgarden/policy)<br>An organization's policy as Open Policy Agent bundles: built in layers from the repository, run in process, disclosed to members, every decision recorded | 0.1.0-alpha.7 | [v0.1.0-alpha.7](https://github.com/fairgarden/policy/tree/v0.1.0-alpha.7) | `packages/policy` |
+| [`@fairgarden/policy`](https://github.com/fairgarden/policy)<br>An organization's policy as Open Policy Agent bundles: built in layers from the repository, run in process, disclosed to members, every decision recorded | 0.1.0-alpha.8 | [795f613](https://github.com/fairgarden/policy/commit/795f613e2c5d99324ec66b831592d56ba24f8a90) — unreleased, after v0.1.0-alpha.7 | `packages/policy` |
+
+A module pinned at a commit rather than a tag is being shipped ahead of
+its last release, so its stated version is not what is deployed.
 
 <!-- /fg:modules -->
 
