@@ -317,6 +317,26 @@
         "OPA",
         "REGAL"
       ]
+    },
+    "@fairgarden/meetings#build": {
+      "dependsOn": [
+        "^build",
+        "@fairgarden/core-policies#build"
+      ],
+      "outputs": [
+        ".next/**",
+        "!.next/cache/**",
+        "dist/**",
+        ".policy/**"
+      ]
+    },
+    "@fairgarden/meetings#dev": {
+      "dependsOn": [
+        "^build",
+        "@fairgarden/core-policies#build"
+      ],
+      "persistent": true,
+      "cache": false
     }
   }
 }

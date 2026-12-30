@@ -31,3 +31,6 @@
 [submodule "apps/delivery"]
 	path = apps/delivery
 	url = https://github.com/fairgarden/delivery.git
+[submodule "apps/meetings"]
+	path = apps/meetings
+	url = https://github.com/fairgarden/meetings.git

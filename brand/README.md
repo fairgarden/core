@@ -19,6 +19,7 @@ each app is on.
 | `members/logo.svg` | `purple9`, `#8e4ec6` | members, on `heather` |
 | `procedure/logo.svg` | `gray9`, `#8d8d8d` | procedure, on `white` with `gray` |
 | `delivery/logo.svg` | between `red11` and `red12`, `#97222b` | delivery, on `rose` |
+| `meetings/logo.svg` | `brown9`, `#ad7f58` | meetings, on `paper` |
 
 A folder is a service's client ID. `logo-dark.svg` beside one would replace it
 on dark pages. See id's docs, "Name and logos".

@@ -30,6 +30,7 @@ overrides:
   "@fairgarden/id": "workspace:*"
   "@fairgarden/indicators": "workspace:*"
   "@fairgarden/localization": "workspace:*"
+  "@fairgarden/meetings": "workspace:*"
   "@fairgarden/members": "workspace:*"
   "@fairgarden/monolith": "workspace:*"
   "@fairgarden/policy": "workspace:*"
