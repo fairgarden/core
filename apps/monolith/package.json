@@ -18,6 +18,7 @@
     "@fairgarden/id": "workspace:*",
     "@fairgarden/indicators": "workspace:0.1.0-alpha.0",
     "@fairgarden/localization": "^0.1.0-alpha.0",
+    "@fairgarden/meetings": "workspace:*",
     "@fairgarden/members": "workspace:*",
     "@fairgarden/monolith": "workspace:0.1.0-alpha.0",
     "@fairgarden/procedure": "workspace:*",

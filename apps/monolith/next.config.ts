@@ -10,5 +10,6 @@ export default withMonolith(
     members: '@fairgarden/members',
     procedure: '@fairgarden/procedure',
     delivery: '@fairgarden/delivery',
+    meetings: '@fairgarden/meetings',
   }
 )

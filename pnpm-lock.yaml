@@ -959,6 +959,9 @@ importers:
       '@fairgarden/localization':
         specifier: workspace:*
         version: link:../../packages/localization
+      '@fairgarden/meetings':
+        specifier: workspace:*
+        version: link:../meetings
       '@fairgarden/members':
         specifier: workspace:*
         version: link:../members

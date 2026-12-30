@@ -208,6 +208,30 @@
         "FG_ID_NAME"
       ]
     },
+    "@fairgarden/meetings#build": {
+      "dependsOn": [
+        "^build",
+        "@fairgarden/core-policies#build"
+      ],
+      "inputs": [
+        "$TURBO_DEFAULT$",
+        "$TURBO_ROOT$/brand/**"
+      ],
+      "outputs": [
+        ".next/**",
+        "!.next/cache/**",
+        "dist/**",
+        ".policy/**",
+        ".chromium/**",
+        "public/brand/**"
+      ],
+      "env": [
+        "FG_BRAND_DIR",
+        "FG_ID_NAME",
+        "FG_MEETINGS_ID_URL",
+        "VERCEL"
+      ]
+    },
     "@fairgarden/core-monolith#build": {
       "dependsOn": [
         "^build:libs",
@@ -237,6 +261,7 @@
         "FG_BRAND_DIR",
         "FG_DELIVERY_ID_URL",
         "FG_ID_NAME",
+        "FG_MEETINGS_ID_URL",
         "FG_MEMBERS_ID_URL",
         "FG_PROCEDURE_ID_URL",
         "VERCEL"
@@ -273,6 +298,14 @@
       "persistent": true,
       "cache": false
     },
+    "@fairgarden/meetings#dev": {
+      "dependsOn": [
+        "^build",
+        "@fairgarden/core-policies#build"
+      ],
+      "persistent": true,
+      "cache": false
+    },
     "@fairgarden/core-monolith#dev": {
       "dependsOn": [
         "^build:libs",
@@ -301,6 +334,11 @@
         "^build:libs"
       ]
     },
+    "@fairgarden/meetings#build:libs": {
+      "dependsOn": [
+        "^build:libs"
+      ]
+    },
     "@fairgarden/core-policies#lint": {
       "dependsOn": [
         "^build"
@@ -317,26 +355,6 @@
         "OPA",
         "REGAL"
       ]
-    },
-    "@fairgarden/meetings#build": {
-      "dependsOn": [
-        "^build",
-        "@fairgarden/core-policies#build"
-      ],
-      "outputs": [
-        ".next/**",
-        "!.next/cache/**",
-        "dist/**",
-        ".policy/**"
-      ]
-    },
-    "@fairgarden/meetings#dev": {
-      "dependsOn": [
-        "^build",
-        "@fairgarden/core-policies#build"
-      ],
-      "persistent": true,
-      "cache": false
     }
   }
 }
