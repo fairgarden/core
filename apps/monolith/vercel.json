@@ -3,7 +3,9 @@
   "framework": "nextjs",
   "schedules": {
     "deliveries-due": { "schedule": "*/15 * * * *", "path": "/delivery/api/webhooks/due" },
-    "meetings-due": { "schedule": "*/30 * * * *", "path": "/meetings/api/webhooks/due" }
+    "meetings-due": { "schedule": "*/30 * * * *", "path": "/meetings/api/webhooks/due" },
+    "members-due": { "schedule": "0 */6 * * *", "path": "/members/api/webhooks/due" },
+    "procedure-due": { "schedule": "30 */6 * * *", "path": "/procedure/api/webhooks/due" }
   },
   "installCommand": "cd ../.. && pnpm install --frozen-lockfile",
   "buildCommand": "cd ../.. && pnpm run build"
