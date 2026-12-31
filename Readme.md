@@ -2,7 +2,7 @@
 
 <!-- fg:version -->
 
-Version **26.12.01-alpha.11**
+Version **26.12.01-alpha.12**
 
 <!-- /fg:version -->
 
