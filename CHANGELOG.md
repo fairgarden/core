@@ -1,5 +1,7 @@
 # Changelog
 
+## 26.12.01-alpha.12
+
 ## 26.12.01-alpha.11
 
 - Meetings, at `/meetings`: plan a meeting, send the notice, hold it, and keep the minutes. Members vote on their phones, and what they decide is carried out in the other apps. It needs `FG_MEETINGS_SECRET` ([#43](https://github.com/fairgarden/core/pull/43))
