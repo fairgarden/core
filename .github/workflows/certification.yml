@@ -98,7 +98,7 @@ jobs:
         run: pnpm install --frozen-lockfile
 
       - name: Build what reads the documents
-        run: pnpm exec turbo run build --filter=@fairgarden/policy --filter=@fairgarden/distribution
+        run: pnpm exec turbo run build --filter=@fairgarden/policy --filter=@fairgarden/distribution --filter=@fairgarden/localization
 
       - name: Compare them with the checklist
         run: pnpm --filter @fairgarden/procedure exec vitest run test/apps-ask.test.ts test/examples.test.ts
