@@ -10,21 +10,18 @@ Version **26.12.01-alpha.11**
 
 | Module | Version | Pinned at | Path |
 | --- | --- | --- | --- |
-| [`@fairgarden/delivery`](https://github.com/fairgarden/delivery)<br>Sends what an organization's services have for its members: by email, by post or in person | 0.1.0-alpha.4 | [dbe16b1](https://github.com/fairgarden/delivery/commit/dbe16b195c54d12a8e05d44b36380c91820d7560) — unreleased, after v0.1.0-alpha.3 | `apps/delivery` |
-| [`@fairgarden/id`](https://github.com/fairgarden/id) | 0.1.0-alpha.10 | [703bc40](https://github.com/fairgarden/id/commit/703bc4025f4e169f9c9a9bae57c65b5be67ef618) — unreleased, after v0.1.0-alpha.9 | `apps/id` |
-| [`@fairgarden/meetings`](https://github.com/fairgarden/meetings)<br>Plans an organization’s meetings, holds them, and keeps the minutes | 0.1.0-alpha.0 | [v0.1.0-alpha.0](https://github.com/fairgarden/meetings/tree/v0.1.0-alpha.0) | `apps/meetings` |
-| [`@fairgarden/members`](https://github.com/fairgarden/members) | 0.1.0-alpha.9 | [1ac6d3a](https://github.com/fairgarden/members/commit/1ac6d3a607c06b117e84b78cd6811816534b853e) — unreleased, after v0.1.0-alpha.8 | `apps/members` |
-| [`@fairgarden/procedure`](https://github.com/fairgarden/procedure)<br>An organization's bylaws, and its policies and procedures: drafted as what people do, decided by rules anyone can read, run as Open Policy Agent policy | 0.1.0-alpha.12 | [8a1e4cf](https://github.com/fairgarden/procedure/commit/8a1e4cfb5f3d6d6798602b5acaa35e3162b7275f) — unreleased, after v0.1.0-alpha.11 | `apps/procedure` |
+| [`@fairgarden/delivery`](https://github.com/fairgarden/delivery)<br>Sends what an organization's services have for its members: by email, by post or in person | 0.1.0-alpha.4 | [v0.1.0-alpha.4](https://github.com/fairgarden/delivery/tree/v0.1.0-alpha.4) | `apps/delivery` |
+| [`@fairgarden/id`](https://github.com/fairgarden/id) | 0.1.0-alpha.10 | [v0.1.0-alpha.10](https://github.com/fairgarden/id/tree/v0.1.0-alpha.10) | `apps/id` |
+| [`@fairgarden/meetings`](https://github.com/fairgarden/meetings)<br>Plans an organization’s meetings, holds them, and keeps the minutes | 0.1.0-alpha.1 | [v0.1.0-alpha.1](https://github.com/fairgarden/meetings/tree/v0.1.0-alpha.1) | `apps/meetings` |
+| [`@fairgarden/members`](https://github.com/fairgarden/members) | 0.1.0-alpha.9 | [v0.1.0-alpha.9](https://github.com/fairgarden/members/tree/v0.1.0-alpha.9) | `apps/members` |
+| [`@fairgarden/procedure`](https://github.com/fairgarden/procedure)<br>An organization's bylaws, and its policies and procedures: drafted as what people do, decided by rules anyone can read, run as Open Policy Agent policy | 0.1.0-alpha.12 | [v0.1.0-alpha.12](https://github.com/fairgarden/procedure/tree/v0.1.0-alpha.12) | `apps/procedure` |
 | [`@fairgarden/certification`](https://github.com/fairgarden/certification)<br>Browser tests across a distribution's modules, as a monolith or each on its own, and the checks an app passes to be certified for FairGarden | 0.1.0-alpha.6 | [v0.1.0-alpha.6](https://github.com/fairgarden/certification/tree/v0.1.0-alpha.6) | `packages/certification` |
-| [`@fairgarden/design`](https://github.com/fairgarden/design)<br>FairGarden Design System | 0.1.0-alpha.14 | [v0.1.0-alpha.14](https://github.com/fairgarden/design/tree/v0.1.0-alpha.14) | `packages/design` |
+| [`@fairgarden/design`](https://github.com/fairgarden/design)<br>FairGarden Design System | 0.1.0-alpha.15 | [v0.1.0-alpha.15](https://github.com/fairgarden/design/tree/v0.1.0-alpha.15) | `packages/design` |
 | [`@fairgarden/distribution`](https://github.com/fairgarden/distribution)<br>Compose versioned modules into a distribution, and extend one distribution from another | 0.1.0-alpha.15 | [v0.1.0-alpha.15](https://github.com/fairgarden/distribution/tree/v0.1.0-alpha.15) | `packages/distribution` |
 | [`@fairgarden/indicators`](https://github.com/fairgarden/indicators)<br>Put locale, preferences and flags into the path, so every variant of a Next.js page is a static cache key | 0.1.0-alpha.3 | [v0.1.0-alpha.3](https://github.com/fairgarden/indicators/tree/v0.1.0-alpha.3) | `packages/indicators` |
 | [`@fairgarden/localization`](https://github.com/fairgarden/localization)<br>Fluent translations for React: compiled at build time, typed from the source locale, formatted on the server | 0.1.0-alpha.3 | [v0.1.0-alpha.3](https://github.com/fairgarden/localization/tree/v0.1.0-alpha.3) | `packages/localization` |
 | [`@fairgarden/monolith`](https://github.com/fairgarden/monolith)<br>Compose several Next.js apps into a single deployable monolith | 0.1.0-alpha.1 | [v0.1.0-alpha.1](https://github.com/fairgarden/monolith/tree/v0.1.0-alpha.1) | `packages/monolith` |
 | [`@fairgarden/policy`](https://github.com/fairgarden/policy)<br>An organization's policy as Open Policy Agent bundles: built in layers from the repository, run in process, disclosed to members, every decision recorded | 0.1.0-alpha.8 | [v0.1.0-alpha.8](https://github.com/fairgarden/policy/tree/v0.1.0-alpha.8) | `packages/policy` |
-
-A module pinned at a commit rather than a tag is being shipped ahead of
-its last release, so its stated version is not what is deployed.
 
 <!-- /fg:modules -->
 
